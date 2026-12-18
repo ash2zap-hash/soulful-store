@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Soulful Store</title>
+<meta name="claude:search" content="A plum, lavender and gold wellness affiliate storefront by Soulful Academy with crystals, Reiki tools, oracle cards, journals, aromatherapy, meditation, self-care, sacred-space décor and books. Shoppers browse category pages with filter tabs, search, save favourites, and buy each item on Amazon India. Includes a home page with a sunset hero, top picks, new arrivals and an about page.">
+<meta name="description" content="Handpicked tools, books and wellness essentials for your healing, growth and transformation journey, curated by Soulful Academy.">
+<meta name="theme-color" content="#4a1a55">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--plum:#5a2366;--plum2:#7b3a88;--deep:#3a1443;--ink:#2d1a33;--muted:#6e5f74;--gold:#c9973f;--gold2:#e9b44c;--blush:#fcf4f1;--blush2:#f8e9e6;--lav:#efe3f2;--line:#eddfe4;--card:#fff;--serif:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--blush);color:var(--ink);font:15px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
+img{display:block;max-width:100%}
+.wrap{width:min(1240px,100% - 32px);margin-inline:auto}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* header */
+.hd{position:sticky;top:0;z-index:30;background:linear-gradient(90deg,#4a1a55,#6a2b75 60%,#5a2366);color:#fff;box-shadow:0 4px 18px #3a144333}
+.bar{display:flex;align-items:center;gap:24px;height:74px}
+.logo{display:flex;align-items:center;gap:12px;flex:none}
+.logo svg{width:48px;height:40px}
+.logo b{display:block;font:600 22px/1.1 var(--serif)}
+.logo small{display:block;font-size:12px;opacity:.85;margin-top:2px}
+.nav{display:flex;gap:30px;margin-inline:auto;font-size:14px;font-weight:500}
+.nav>a,.ddb{padding:8px 0;border:0;background:none;cursor:pointer;color:#fff;opacity:.92}
+.nav>a:hover,.ddb:hover,.nav a.on{opacity:1;color:#f7d79a}
+.ddw{position:relative}
+.dd{position:absolute;top:100%;left:-20px;width:560px;background:#fff;color:var(--ink);border-radius:14px;padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:4px;box-shadow:0 18px 50px #3a144340;opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+.ddw:hover .dd,.ddw:focus-within .dd{opacity:1;visibility:visible;transform:none}
+.dd a{display:flex;align-items:center;gap:12px;padding:8px;border-radius:10px;font-size:14px}
+.dd a:hover{background:var(--lav)}
+.dd img{width:48px;height:36px;object-fit:cover;border-radius:6px}
+.icons{display:flex;gap:6px;align-items:center}
+.ib{width:44px;height:44px;border:0;background:none;display:grid;place-items:center;cursor:pointer;color:inherit;position:relative;border-radius:50%}
+.ib:hover{background:#ffffff1f}
+.ib svg{width:24px;height:24px}
+.cnt{position:absolute;top:4px;right:2px;min-width:18px;height:18px;border-radius:9px;background:#fff;color:var(--plum);font-size:11px;font-weight:600;display:grid;place-items:center;padding:0 4px}
+.menu{display:none}
+.sbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 0}
+.sbar input{width:100%;height:48px;border:1px solid var(--line);border-radius:999px;padding:0 20px;font-size:16px;background:var(--blush);outline:none}
+.sbar input:focus{border-color:var(--plum2)}
+
+/* drawer */
+.drawer{position:fixed;inset:0;z-index:50;display:none}
+.drawer.open{display:block}
+.drawer .ov{position:absolute;inset:0;background:#2d1a3399}
+.drawer nav{position:absolute;inset:0 auto 0 0;width:min(320px,86%);background:#fff;padding:20px;overflow:auto;display:flex;flex-direction:column;gap:2px}
+.drawer nav a{padding:12px 10px;border-radius:10px;font-weight:500}
+.drawer nav a:hover{background:var(--lav)}
+.drawer h4{font:600 13px Poppins;color:var(--muted);margin:16px 10px 4px}
+
+/* hero */
+.hero{background:radial-gradient(ellipse at 72% 10%,#fde9cf 0,#fde9cf00 40%),linear-gradient(100deg,#efd3df,#e5cbe4 38%,#eccfdc 62%,#f5dbc9);display:grid;grid-template-columns:1fr 1.3fr 1fr;align-items:stretch;min-height:440px;overflow:hidden}
+.hero .pic{height:100%;object-fit:cover;width:100%;-webkit-mask-image:linear-gradient(90deg,#000 72%,transparent);mask-image:linear-gradient(90deg,#000 72%,transparent)}
+.hero .still{-webkit-mask-image:linear-gradient(270deg,#000 72%,transparent);mask-image:linear-gradient(270deg,#000 72%,transparent);object-position:left bottom}
+.htxt{text-align:center;align-self:center;padding:30px 10px}
+.htxt svg{width:70px;height:56px}
+.htxt h1{font:600 clamp(40px,4.6vw,60px)/1.05 var(--serif);color:var(--deep);margin:6px 0 4px}
+.htxt h2{font:600 clamp(22px,2.3vw,30px)/1.2 var(--serif);color:var(--deep);margin:0 0 16px}
+.htxt p{font-size:17px;color:#4a3550;margin:0 auto 22px;max-width:440px}
+.hm{display:none}
+.pill{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 28px;border-radius:999px;background:linear-gradient(180deg,#7b3a88,#5a2366);color:#fff;font-weight:500;box-shadow:0 8px 20px #5a236640;transition:.2s}
+.pill:hover{transform:translateY(-2px)}
+.pill.gold{background:linear-gradient(180deg,#f8d77a,#e9ae3c);color:var(--deep);box-shadow:0 8px 20px #c9973f50;font-weight:600}
+
+.hero .me{object-position:50% 22%}.about img.me{object-position:50% 18%;aspect-ratio:4/5}
+/* trust */
+.trust{background:var(--blush2);border-bottom:1px solid var(--line)}
+.trust .wrap{display:flex;justify-content:space-between;gap:16px;padding:18px 0}
+.ti{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:500;line-height:1.35}
+.ti svg{width:34px;height:34px;flex:none;color:var(--plum)}
+
+/* sections */
+.sec{padding:56px 0 20px}
+.st{text-align:center;margin-bottom:28px}
+.st h2{font:600 clamp(26px,3vw,34px)/1.15 var(--serif);color:var(--deep);margin:0;display:flex;align-items:center;justify-content:center;gap:22px}
+.st h2::before,.st h2::after{content:"";height:1px;width:clamp(30px,8vw,100px);background:linear-gradient(90deg,transparent,var(--gold))}
+.st h2::after{background:linear-gradient(270deg,transparent,var(--gold))}
+.st .star{color:var(--gold);font-size:14px;margin-top:6px;letter-spacing:6px}
+.st p{color:var(--muted);margin:8px 0 0}
+
+/* category tiles */
+.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.cat{width:calc((100% - 128px)/9);text-align:center;font-weight:500;font-size:14px;line-height:1.3}
+.cat img{width:100%;aspect-ratio:3/2.1;object-fit:cover;border-radius:10px;margin-bottom:10px;box-shadow:0 6px 18px #5a236622;transition:.2s}
+.cat:hover img{transform:translateY(-4px);box-shadow:0 12px 26px #5a236638}
+
+/* banner */
+.sacred{margin-top:56px;background:radial-gradient(ellipse at 50% 120%,#f9d9b8 0,#f9d9b800 55%),linear-gradient(100deg,#d8b3d6,#e9c4d9 40%,#f1cdd0 65%,#eecbb8);display:grid;grid-template-columns:1fr 1.3fr 1fr;min-height:230px;overflow:hidden}
+.sacred img{height:100%;width:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,#000 65%,transparent);mask-image:linear-gradient(90deg,#000 65%,transparent)}
+.sacred img.r{-webkit-mask-image:linear-gradient(270deg,#000 65%,transparent);mask-image:linear-gradient(270deg,#000 65%,transparent)}
+.sacred div{text-align:center;align-self:center;padding:28px 10px}
+.sacred h2{font:600 clamp(28px,3.2vw,40px)/1.1 var(--serif);color:var(--deep);margin:0 0 10px}
+.sacred p{margin:0 0 18px;font-size:17px;color:#3f2a45}
+
+/* product cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px}
+.grid.six{grid-template-columns:repeat(6,minmax(0,1fr))}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center;position:relative;display:flex;flex-direction:column;transition:.2s}
+.pc:hover{box-shadow:0 14px 34px #5a236620;transform:translateY(-3px)}
+.badge{position:absolute;left:12px;top:12px;z-index:1;background:linear-gradient(180deg,#e8a64b,#d58a2c);color:#fff;font-size:11px;font-weight:600;padding:3px 9px;border-radius:4px}
+.badge.new{background:linear-gradient(180deg,#8b4c98,#6a2b75)}
+.heart{position:absolute;right:6px;top:6px;z-index:1;width:40px;height:40px;border:0;background:none;cursor:pointer;color:var(--deep);display:grid;place-items:center}
+.heart svg{width:22px;height:22px}
+.heart.on svg{fill:#c2456b;color:#c2456b}
+.pimg{display:grid;place-items:center;aspect-ratio:4/3;margin:18px 0 10px}
+.pimg{overflow:hidden}.pimg img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+.ph{width:72%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:44px;color:var(--plum);background:radial-gradient(circle at 35% 30%,#fff 0,#f6e3ee 45%,#e9d3ec 100%);box-shadow:inset 0 0 0 1px #e7d2e6}
+.pc h3{font:500 14px/1.35 Poppins;margin:0 0 4px;min-height:38px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc p{font-size:12px;color:var(--muted);margin:0 0 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.price{font-size:12px;color:var(--plum2);font-weight:500;margin:auto 0 10px}
+.buy{display:flex;align-items:center;justify-content:center;gap:6px;min-height:40px;border-radius:6px;background:linear-gradient(180deg,#fbdc83,#f1b53f);color:#1f1224;font-size:13px;font-weight:600;box-shadow:inset 0 -1px 0 #d99a2b}
+.buy:hover{filter:brightness(1.04)}
+.more{text-align:center;margin-top:26px}
+.more a{color:var(--plum);font-weight:600;border-bottom:1px solid var(--gold);padding-bottom:2px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:8px}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;gap:16px;align-items:flex-start}
+.step b{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--lav);color:var(--plum);font:600 18px var(--serif)}
+.step h3{margin:0 0 4px;font:600 18px var(--serif);color:var(--deep)}
+.step p{margin:0;font-size:14px;color:var(--muted)}
+
+/* listing page */
+.crumb{font-size:13px;color:var(--muted);padding:18px 0 12px}
+.crumb a:hover{color:var(--plum)}
+.cband{height:210px;border-radius:16px;overflow:hidden;background:linear-gradient(100deg,#f8e4ec,#efdcf0 55%,#f3d9e6);display:grid;grid-template-columns:1.7fr 1fr;grid-template-rows:100%}
+.cband div{padding:32px 36px;align-self:center}
+.cband h1{font:600 clamp(28px,3.4vw,42px)/1.1 var(--serif);color:var(--deep);margin:0 0 8px}
+.cband p{margin:0;color:#4a3550;font-size:16px}
+.cband img{height:100%;width:100%;min-height:0;object-fit:cover;-webkit-mask-image:linear-gradient(270deg,#000 60%,transparent);mask-image:linear-gradient(270deg,#000 60%,transparent)}
+.tools{display:flex;align-items:center;gap:14px;margin:22px 0 18px;flex-wrap:wrap}
+.chips{display:flex;gap:10px;overflow-x:auto;flex:1;padding-bottom:4px;scrollbar-width:none}
+.chip{flex:none;min-height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:14px}
+.chip.on{background:linear-gradient(180deg,#a578c4,#8a58ab);color:#fff;border-color:transparent}
+.sort{min-height:42px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:0 12px;font-size:14px}
+.count{font-size:13px;color:var(--muted)}
+.empty{grid-column:1/-1;text-align:center;padding:50px 20px;background:#fff;border-radius:12px;color:var(--muted)}
+
+/* about */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;padding-top:30px}
+.about img{border-radius:20px;width:100%;aspect-ratio:1;object-fit:cover;object-position:left}
+.about h1{font:600 clamp(30px,3.6vw,44px)/1.1 var(--serif);color:var(--deep);margin:0 0 14px}
+.about p{font-size:16px;color:#4a3550;max-width:62ch}
+.note{background:var(--lav);border-radius:16px;padding:28px 32px;margin-top:40px}
+.note h3{font:600 22px var(--serif);color:var(--deep);margin:0 0 6px}
+.note p{margin:0;color:#4a3550}
+
+/* footer */
+footer{background:linear-gradient(180deg,#43174d,#2f0f37);color:#f1e3f1;margin-top:70px;padding:50px 0 26px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h4{font:600 18px var(--serif);color:#f7d79a;margin:0 0 12px}
+footer p,footer a{font-size:14px;color:#dccbdc}
+footer a:hover{color:#fff}
+.fl{display:grid;gap:6px}
+.disc{border-top:1px solid #ffffff22;margin-top:34px;padding-top:18px;font-size:13px;color:#cdb8cf;line-height:1.7}
+.disc b{color:#fff}
+
+@media(max-width:1180px){.cat{width:calc((100% - 64px)/5)}.grid.six{grid-template-columns:repeat(3,minmax(0,1fr))}.nav{gap:20px}}
+@media(max-width:900px){
+.hd{background:#fffaf8;color:var(--ink);box-shadow:0 2px 12px #5a236614}
+.ib:hover{background:var(--lav)}.cnt{background:var(--plum);color:#fff}
+.bar{height:66px;gap:6px}.nav{display:none}.menu{display:grid}
+.logo{margin-inline:auto;flex-direction:column;gap:0;text-align:center}.logo svg{width:40px;height:28px}.logo b{font-size:18px;color:var(--deep)}.logo small{font-size:11px;color:var(--muted)}
+.icons .srch{display:none}
+.hero{grid-template-columns:1fr 1fr;min-height:300px}.hero .still,.htxt .hd1{display:none}
+.htxt{padding:24px 14px 24px 0}.htxt .full{display:none}.hm{display:block}
+.hm svg{width:46px;height:34px}.hm h1{font:600 clamp(22px,5.4vw,30px)/1.2 var(--serif);color:var(--deep);margin:4px 0 14px}
+.hm .pill{min-height:44px;padding:0 20px;font-size:14px}
+.trust .wrap{overflow-x:auto;justify-content:flex-start;gap:26px;scrollbar-width:none}.ti{flex:none}
+.cat{width:calc((100% - 32px)/3)}
+.sacred{grid-template-columns:1fr}.sacred img:first-child{display:none}.sacred img.r{height:180px;-webkit-mask-image:linear-gradient(0deg,#000 70%,transparent);mask-image:linear-gradient(0deg,#000 70%,transparent)}
+.steps{grid-template-columns:1fr}.cat br{display:none}.chips{flex:1 1 100%}.tools .count{margin-right:auto}
+.cband{grid-template-columns:1fr 1fr}.cband div{padding:22px 18px}
+.about{grid-template-columns:1fr}.about img{max-width:420px}
+.fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}
+}
+@media(max-width:560px){.grid,.grid.six{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pc{padding:10px}.pc p{display:none}.cband{grid-template-columns:1.3fr 1fr;height:170px;min-height:0}.cband p{font-size:13px}.fg{grid-template-columns:1fr}.sec{padding-top:44px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="lotus" viewBox="0 0 60 48"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M30 6c-6 8-7 20 0 32 7-12 6-24 0-32z"/><path d="M30 38C21 33 15 23 17 13c8 4 12 13 13 25z"/><path d="M30 38c9-5 15-15 13-25-8 4-12 13-13 25z"/><path d="M30 38C19 37 9 30 6 20c10 0 18 7 24 18z"/><path d="M30 38c11-1 21-8 24-18-10 0-18 7-24 18z"/><path d="M8 42c8-3 16-4 22-4s14 1 22 4"/></g></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M12 20s-7.5-4.6-9.3-9.2C1.4 7.4 3.6 4 7.1 4c2.1 0 3.6 1.2 4.9 3 1.3-1.8 2.8-3 4.9-3 3.5 0 5.7 3.4 4.4 6.8C19.5 15.4 12 20 12 20z"/></symbol>
+</svg>
+
+<header class="hd">
+ <div class="wrap bar">
+  <button class="ib menu" id="menuBtn" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <a class="logo" href="#home" aria-label="The Soulful Store home"><svg style="color:#d9a94e"><use href="#lotus"/></svg><span><b>The Soulful Store</b><small>by Soulful Academy</small></span></a>
+  <nav class="nav" aria-label="Main">
+   <a href="#home" data-r="home">Home</a>
+   <div class="ddw"><button class="ddb" aria-haspopup="true">Shop by Category ▾</button><div class="dd" id="dd"></div></div>
+   <a href="#top-picks" data-r="top-picks">Top Picks</a>
+   <a href="#new-arrivals" data-r="new-arrivals">New Arrivals</a>
+   <a href="#about" data-r="about">About</a>
+  </nav>
+  <div class="icons">
+   <button class="ib srch" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg></button>
+   <a class="ib" href="#saved" aria-label="Saved items"><svg><use href="#heart"/></svg><span class="cnt" id="savedCount">0</span></a>
+  </div>
+ </div>
+ <div class="sbar" id="sbar" hidden><div class="wrap"><input id="q" type="search" placeholder="Search crystals, journals, singing bowls…" aria-label="Search products"></div></div>
+</header>
+
+<div class="drawer" id="drawer"><div class="ov" id="ov"></div>
+ <nav aria-label="Mobile menu" id="dnav">
+  <a href="#home">Home</a><a href="#top-picks">Top Picks</a><a href="#new-arrivals">New Arrivals</a><a href="#all">Shop everything</a><a href="#saved">Saved items</a><a href="#about">About</a>
+  <h4>Shop by category</h4><div id="dcats" style="display:grid"></div>
+ </nav>
+</div>
+
+<main>
+<!-- HOME -->
+<div id="vHome">
+ <section class="hero">
+  <img class="pic me" src="images/rekha.jpg" alt="Rekha Babulkar, founder of Soulful Academy">
+  <div class="htxt">
+   <div class="full">
+    <svg style="color:#c9973f"><use href="#lotus"/></svg>
+    <h1>The Soulful Store</h1>
+    <h2>by Soulful Academy</h2>
+    <p>Handpicked tools, books &amp; wellness essentials for your Healing, Growth &amp; Transformation Journey</p>
+    <a class="pill" href="#all">Explore the Collections →</a>
+   </div>
+   <div class="hm">
+    <svg style="color:#c9973f"><use href="#lotus"/></svg>
+    <h1>Curated for Your Healing &amp; Growth Journey</h1>
+    <a class="pill" href="#all">Explore Now →</a>
+   </div>
+  </div>
+  <img class="pic still" src="images/hero-stilllife.jpg" alt="Singing bowl, amethyst and rose quartz crystals beside a glowing lantern">
+ </section>
+
+ <div class="trust"><div class="wrap">
+  <div class="ti"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 29c-6-3-10-9-9-16 5 1 9 6 9 16zm0 0c6-3 10-9 9-16-5 1-9 6-9 16zm0 0c-3-6-3-13 0-19 3 6 3 13 0 19z"/><path d="M6 30h22"/></svg>Curated by<br>Rekha Babulkar</div>
+  <div class="ti"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 4l11 4v8c0 7-5 12-11 14C11 28 6 23 6 16V8z"/><path d="m12 17 4 4 7-8"/></svg>Trusted Amazon<br>Shopping</div>
+  <div class="ti"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9h17v14H3zM20 14h6l5 5v4H20z"/><circle cx="9" cy="25" r="2.5"/><circle cx="26" cy="25" r="2.5"/></svg>Home Delivery<br>by Amazon</div>
+  <div class="ti"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="7" y="15" width="20" height="15" rx="2"/><path d="M11 15v-4a6 6 0 0 1 12 0v4M17 21v4"/></svg>Safe &amp; Secure<br>Checkout on Amazon</div>
+  <div class="ti"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 28s-11-6.6-13.5-13.4C1.6 9.6 4.8 5 9.9 5c3 0 5.3 1.7 7.1 4.3C18.8 6.7 21.1 5 24.1 5c5.1 0 8.3 4.6 6.4 9.6C28 21.4 17 28 17 28z"/></svg>Support Your<br>Soulful Journey</div>
+ </div></div>
+
+ <section class="sec"><div class="wrap">
+  <div class="st"><h2>Shop by Soulful Categories</h2><div class="star">✦</div></div>
+  <div class="cats" id="cats"></div>
+ </div></section>
+
+ <section class="sacred">
+  <img src="images/banner-meditator.jpg" alt="">
+  <div><h2>Create Your<br>Sacred Space at Home</h2><p>Meditation • Healing • Manifestation • Self-Love</p><a class="pill gold" href="#sacred-space">Shop Now →</a></div>
+  <img class="r" src="images/cat-sacred-space.jpg" alt="Candles, amethyst and a Buddha statue on an altar">
+ </section>
+
+ <section class="sec"><div class="wrap">
+  <div class="st"><h2>Rekha's Top Picks for Our Community</h2><div class="star">✦</div></div>
+  <div class="grid six" id="homePicks"></div>
+  <div class="more"><a href="#top-picks">See all top picks →</a></div>
+ </div></section>
+
+ <section class="sec"><div class="wrap">
+  <div class="st"><h2>New Arrivals</h2><div class="star">✦</div></div>
+  <div class="grid six" id="homeNew"></div>
+  <div class="more"><a href="#new-arrivals">See all new arrivals →</a></div>
+ </div></section>
+
+ <section class="sec"><div class="wrap">
+  <div class="st"><h2>How It Works</h2><div class="star">✦</div></div>
+  <div class="steps">
+   <div class="step"><b>1</b><div><h3>Choose with intention</h3><p>Browse tools Rekha has curated for your practice, from crystals to journals.</p></div></div>
+   <div class="step"><b>2</b><div><h3>Buy on Amazon</h3><p>Tap "Buy on Amazon" to see today's price and check out safely on Amazon.</p></div></div>
+   <div class="step"><b>3</b><div><h3>Delivered to your door</h3><p>Amazon handles delivery and returns, so you can focus on your journey.</p></div></div>
+  </div>
+ </div></section>
+</div>
+
+<!-- LISTING (category, all, picks, new, saved, search) -->
+<div id="vList" hidden><div class="wrap">
+ <div class="crumb"><a href="#home">Home</a> › <span id="crumb"></span></div>
+ <div class="cband"><div><h1 id="lTitle"></h1><p id="lTag"></p></div><img id="lImg" src="images/cat-crystals.jpg" alt=""></div>
+ <div class="tools"><div class="chips" id="chips"></div><span class="count" id="count"></span>
+  <select class="sort" id="sort" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="az">Name: A to Z</option><option value="za">Name: Z to A</option></select></div>
+ <div class="grid" id="list"></div>
+</div></div>
+
+<!-- ABOUT -->
+<div id="vAbout" hidden><div class="wrap">
+ <div class="about">
+  <img class="me" src="images/rekha.jpg" alt="Rekha Babulkar">
+  <div>
+   <h1>About The Soulful Store</h1>
+   <p>The Soulful Store is a curated collection from Soulful Academy, created for our community of learners. Every item here has been chosen to support the practices we explore together: meditation, Reiki, manifestation, self-love and mindful living.</p>
+   <p>We don't hold stock or ship anything ourselves. When you tap "Buy on Amazon", you check out directly on Amazon, which handles payment, delivery and returns.</p>
+   <a class="pill" href="#all">Explore the Collections →</a>
+  </div>
+ </div>
+ <div class="note"><h3>Good tools. Gentle reminders.</h3><p>Choose what feels useful and take what serves you. No product replaces qualified professional care or the inner work you do. Product details, prices and seller policies are shown on Amazon; please review them before you buy.</p></div>
+</div></div>
+</main>
+
+<footer><div class="wrap">
+ <div class="fg">
+  <div><a class="logo" href="#home"><svg style="color:#e3b45c"><use href="#lotus"/></svg><span><b style="color:#fff">The Soulful Store</b><small>by Soulful Academy</small></span></a>
+   <p>Handpicked tools, books and wellness essentials for your healing, growth and transformation journey, with Rekha Babulkar and the Soulful Academy community.</p></div>
+  <div><h4>Shop</h4><div class="fl" id="fcats"></div></div>
+  <div><h4>Explore</h4><div class="fl"><a href="#top-picks">Top Picks</a><a href="#new-arrivals">New Arrivals</a><a href="#all">Shop everything</a><a href="#saved">Saved items</a><a href="#about">About</a></div></div>
+ </div>
+ <div class="disc"><b>As an Amazon Associate, Soulful Academy earns from qualifying purchases.</b> Some links on this website are affiliate links. If you buy through them, Soulful Academy may earn a commission at no extra cost to you. Prices, availability and delivery are set by Amazon and its sellers.<br>© <span id="year"></span> Soulful Academy. All rights reserved.</div>
+</div></footer>
+
+<script>
+{
+/* ================================================================
+   AFFILIATE CONFIG: the only part you need to edit to go live
+   ----------------------------------------------------------------
+   amazonTag     your Amazon Associates tracking ID, e.g. "soulfulstore-21"
+   categoryTags  optional extra tracking IDs per category ("" = use amazonTag)
+   Item options  asin:"B0XXXXXXXX" links one exact product instead of a search
+                 img:"images/your-photo.jpg" shows your own product photo
+   ================================================================ */
+const CONFIG={
+  amazonTag:"myaurabliss20-21",
+  amazonDomain:"www.amazon.in",
+  categoryTags:{"crystals":"","reiki":"","oracle-cards":"","journals":"","aromatherapy":"","meditation":"","self-care":"","sacred-space":"","books":""}
+};
+
+const CATS=[
+ {id:"crystals",name:"Crystals & Chakra Healing",short:"Crystals",tag:"Balance • Heal • Align • Manifest",img:"images/cat-crystals.jpg",subs:["Bracelets","Crystal Sets","Raw Crystals","Jewellery"]},
+ {id:"reiki",name:"Reiki & Energy Healing",short:"Reiki",tag:"Cleanse • Channel • Restore",img:"images/cat-reiki.jpg",subs:["Pendulums","Grids & Kits","Space Clearing","Sound Healing"]},
+ {id:"oracle-cards",name:"Angel & Oracle Cards",short:"Oracle Cards",tag:"Ask • Reflect • Receive",img:"images/cat-oracle-cards.jpg",subs:["Angel Cards","Oracle Decks","Affirmation Cards"]},
+ {id:"journals",name:"Journals & Self-Love",short:"Journals",tag:"Write • Reflect • Grow",img:"images/cat-journals.jpg",subs:["Gratitude","Manifestation","Self-Love","Planners"]},
+ {id:"aromatherapy",name:"Aromatherapy & Relaxation",short:"Aromatherapy",tag:"Breathe • Unwind • Restore",img:"images/cat-aromatherapy.jpg",subs:["Diffusers","Essential Oils","Candles & Incense"]},
+ {id:"meditation",name:"Meditation & Mindfulness",short:"Meditation",tag:"Sit • Breathe • Be",img:"images/cat-meditation.jpg",subs:["Cushions & Seats","Singing Bowls","Malas","Mats","Mindful Wear"]},
+ {id:"self-care",name:"Self-care & Beauty Rituals",short:"Self-care",tag:"Nourish • Glow • Honour yourself",img:"images/cat-self-care.jpg",subs:["Face Rituals","Body & Bath"]},
+ {id:"sacred-space",name:"Sacred Space at Home",short:"Sacred Space",tag:"Light • Cleanse • Create",img:"images/cat-sacred-space.jpg",subs:["Altar & Décor","Lamps & Diyas","Daily Rituals"]},
+ {id:"books",name:"Books for the Soul",short:"Books",tag:"Read • Learn • Transform",img:"images/cat-books.jpg",subs:["Spirituality","Self-Growth","Healing"]}
+];
+
+/* pick: number = shows in Top Picks (1–6 also on the home page, in that order)
+   isNew: shows in New Arrivals · tier: estimated commission band, for your planning only */
+const items=[
+{name:"7 Chakra Healing Crystal Bracelet",cat:"crystals",sub:"Bracelets",icon:"◇",tier:"high",pick:1,img:"images/p-bracelet.jpg",desc:"A rainbow bead bracelet inspired by the seven chakras.",query:"7 chakra bracelet natural stone"},
+{name:"Rose Quartz Bracelet",cat:"crystals",sub:"Bracelets",icon:"♡",tier:"high",pick:7,img:"images/p-rosequartz-bracelet.jpg",desc:"A soft pink bracelet, a gentle everyday reminder of self-love.",query:"rose quartz bracelet natural"},
+{name:"Pyrite Bracelet",cat:"crystals",sub:"Bracelets",icon:"✦",tier:"high",pick:8,img:"images/p-pyrite-bracelet.jpg",desc:"A golden stone many wear as a reminder of their abundance intentions.",query:"pyrite bracelet original"},
+{name:"Tiger's Eye Bracelet",cat:"crystals",sub:"Bracelets",icon:"◈",tier:"high",img:"images/p-tigereye-bracelet.jpg",desc:"A warm, banded stone traditionally associated with courage and focus.",query:"tiger eye bracelet natural stone"},
+{name:"7 Chakra Stones Set",cat:"crystals",sub:"Crystal Sets",icon:"✧",tier:"mid",img:"images/p-chakra-stones.jpg",desc:"A colourful set for learning chakra traditions and Reiki layouts.",query:"seven chakra stones set reiki"},
+{name:"Clear Quartz Tumbled Stones",cat:"crystals",sub:"Crystal Sets",icon:"◌",tier:"mid",img:"images/p-clearquartz.jpg",desc:"Polished pocket stones for grids, altars and carrying with you.",query:"clear quartz tumbled stones"},
+{name:"Rose Quartz Raw Crystal",cat:"crystals",sub:"Raw Crystals",icon:"⬙",tier:"mid",isNew:1,img:"images/p-rosequartz-raw.jpg",desc:"A natural rose quartz piece for your altar, desk or bedside.",query:"rose quartz raw crystal natural"},
+{name:"Amethyst Cluster",cat:"crystals",sub:"Raw Crystals",icon:"❖",tier:"mid",img:"images/p-amethyst.jpg",desc:"A natural cluster to bring colour and meaning to your space.",query:"amethyst cluster natural"},
+{name:"Amethyst Crystal Pendant",cat:"crystals",sub:"Jewellery",icon:"⬙",tier:"high",img:"images/p-amethyst-pendant.jpg",desc:"A calming purple stone to wear close to your heart.",query:"amethyst crystal pendant necklace"},
+
+{name:"Crystal Pendulum",cat:"reiki",sub:"Pendulums",icon:"♢",tier:"mid",img:"images/p-pendulum.jpg",desc:"A classic tool used by many practitioners for reflection and dowsing.",query:"crystal pendulum dowsing reiki"},
+{name:"Reiki Crystal Grid Kit",cat:"reiki",sub:"Grids & Kits",icon:"✡",tier:"mid",img:"images/p-reiki-grid.jpg",desc:"A grid cloth and stone kit for setting intentions in your practice.",query:"reiki crystal grid kit"},
+{name:"Selenite Charging Plate",cat:"reiki",sub:"Grids & Kits",icon:"◐",tier:"mid",isNew:1,img:"images/p-selenite.jpg",desc:"A smooth selenite slab to rest your crystals and jewellery on.",query:"selenite charging plate"},
+{name:"White Sage Smudge Sticks",cat:"reiki",sub:"Space Clearing",icon:"☘",tier:"mid",img:"images/p-sage.jpg",desc:"Bundled sage used in space-clearing rituals around the world.",query:"white sage smudge sticks"},
+{name:"Palo Santo Sticks",cat:"reiki",sub:"Space Clearing",icon:"⌇",tier:"mid",img:"images/p-palosanto.jpg",desc:"Fragrant wood sticks for a grounding ritual before practice.",query:"palo santo sticks"},
+{name:"Sound Healing Tuning Forks",cat:"reiki",sub:"Sound Healing",icon:"♫",tier:"mid",isNew:1,img:"images/p-tuningforks.jpg",desc:"A tuning fork set for exploring sound in your energy sessions.",query:"tuning fork set sound healing chakra"},
+
+{name:"Angel Answers Oracle Cards",cat:"oracle-cards",sub:"Angel Cards",icon:"✧",tier:"mid",pick:3,img:"images/p-oracle.jpg",desc:"A gentle yes/no style deck for everyday guidance and reflection.",query:"Angel Answers oracle cards"},
+{name:"Angel Oracle Card Deck",cat:"oracle-cards",sub:"Angel Cards",icon:"✧",tier:"mid",img:"images/p-angel-deck.jpg",desc:"A reflection deck for journaling and contemplation.",query:"angel oracle cards deck"},
+{name:"Oracle Deck with Guidebook",cat:"oracle-cards",sub:"Oracle Decks",icon:"☽",tier:"mid",img:"images/p-oracle-guide.jpg",desc:"A beautifully illustrated deck with a guidebook for beginners.",query:"oracle cards deck with guidebook"},
+{name:"Affirmation Card Deck",cat:"oracle-cards",sub:"Affirmation Cards",icon:"☼",tier:"mid",img:"images/p-affirmation-cards.jpg",desc:"Daily prompts to support intentional thinking.",query:"affirmation cards deck"},
+{name:"Self-Love Affirmation Cards",cat:"oracle-cards",sub:"Affirmation Cards",icon:"♡",tier:"mid",isNew:1,img:"images/p-selflove-cards.jpg",desc:"Kind words to return to, morning and night.",query:"self love affirmation cards"},
+
+{name:"The Gratitude Journal",cat:"journals",sub:"Gratitude",icon:"▤",tier:"mid",pick:4,img:"images/p-journal.jpg",desc:"Make room for reflection and everyday appreciation.",query:"gratitude journal daily"},
+{name:"Manifestation Journal",cat:"journals",sub:"Manifestation",icon:"✺",tier:"mid",pick:9,img:"images/p-manifest-journal.jpg",desc:"Guided pages for scripting, intention-setting and 369-style practice.",query:"manifestation journal guided"},
+{name:"Vision Board Kit",cat:"journals",sub:"Manifestation",icon:"▦",tier:"mid",isNew:1,img:"images/p-visionboard.jpg",desc:"Everything you need to make your goals visible this year.",query:"vision board kit"},
+{name:"Self-Love Journal",cat:"journals",sub:"Self-Love",icon:"♥",tier:"mid",img:"images/p-selflove-journal.jpg",desc:"Guided prompts for self-reflection and kindness.",query:"self love journal guided prompts"},
+{name:"Undated Daily Planner",cat:"journals",sub:"Planners",icon:"▣",tier:"mid",img:"images/p-planner.jpg",desc:"Plan aligned days with space for goals, habits and gratitude.",query:"undated daily planner"},
+
+{name:"Aromatherapy Essential Oil Diffuser",cat:"aromatherapy",sub:"Diffusers",icon:"♨",tier:"mid",pick:5,img:"images/p-diffuser.jpg",desc:"A simple way to shape a calming atmosphere.",query:"aromatherapy essential oil diffuser"},
+{name:"Essential Oils Gift Set",cat:"aromatherapy",sub:"Essential Oils",icon:"♧",tier:"high",pick:10,img:"images/p-oils-set.jpg",desc:"Lavender, eucalyptus and more for your diffuser and rituals.",query:"essential oils set aromatherapy pure"},
+{name:"Soy Scented Candle Set",cat:"aromatherapy",sub:"Candles & Incense",icon:"⌂",tier:"mid",img:"images/p-candles.jpg",desc:"Slow-burning candles to soften any room.",query:"soy scented candles gift set"},
+{name:"Natural Dhoop & Incense",cat:"aromatherapy",sub:"Candles & Incense",icon:"〰",tier:"mid",img:"images/p-dhoop.jpg",desc:"Charcoal-free fragrance to mark the start of practice.",query:"natural dhoop sticks charcoal free"},
+
+{name:"Tibetan Singing Bowl with Striker",cat:"meditation",sub:"Singing Bowls",icon:"◎",tier:"mid",pick:2,img:"images/p-bowl.jpg",desc:"A hand-hammered bowl for mindful sound pauses.",query:"tibetan singing bowl 4 inch with striker"},
+{name:"Buckwheat Meditation Cushion",cat:"meditation",sub:"Cushions & Seats",icon:"◉",tier:"mid",pick:11,img:"images/p-cushion.jpg",desc:"A supportive zafu seat for a comfortable daily practice.",query:"zafu meditation cushion buckwheat"},
+{name:"Wooden Meditation Bench",cat:"meditation",sub:"Cushions & Seats",icon:"⌓",tier:"mid",img:"images/p-bench.jpg",desc:"A kneeling bench that takes pressure off knees during longer sits.",query:"wooden meditation bench folding"},
+{name:"Rudraksha Japa Mala",cat:"meditation",sub:"Malas",icon:"❂",tier:"mid",img:"images/p-rudraksha.jpg",desc:"A traditional 108-bead mala for mantra practice.",query:"rudraksha japa mala 108 beads"},
+{name:"Yoga & Meditation Mat",cat:"meditation",sub:"Mats",icon:"▱",tier:"mid",img:"images/p-yogamat.jpg",desc:"A non-slip mat for movement and stillness.",query:"yoga mat 6mm anti slip"},
+{name:"High-Waist Yoga Pants",cat:"meditation",sub:"Mindful Wear",icon:"⌘",tier:"high",pick:12,img:"images/p-yogapants.jpg",desc:"Soft, stretchy pants for yoga, meditation and slow mornings.",query:"women high waist yoga pants"},
+{name:"Relaxed Yoga Top",cat:"meditation",sub:"Mindful Wear",icon:"☯",tier:"high",img:"images/p-yogatop.jpg",desc:"An easy, breathable top for practice days.",query:"women yoga top relaxed fit"},
+{name:"Cotton Meditation Shawl",cat:"meditation",sub:"Mindful Wear",icon:"⌬",tier:"high",img:"images/p-shawl.jpg",desc:"A light wrap to stay warm and settled during practice.",query:"meditation shawl cotton"},
+{name:"White Cotton Kurta Set",cat:"meditation",sub:"Mindful Wear",icon:"⚘",tier:"high",isNew:1,img:"images/p-kurta.jpg",desc:"Breathable cotton for ceremonies, workshops and everyday calm.",query:"women white cotton kurta set"},
+
+{name:"Rose Quartz Gua Sha & Roller",cat:"self-care",sub:"Face Rituals",icon:"❦",tier:"high",isNew:1,img:"images/p-guasha.jpg",desc:"A slow, soothing facial ritual for your evening routine.",query:"rose quartz gua sha face roller set"},
+{name:"Kumkumadi Face Oil",cat:"self-care",sub:"Face Rituals",icon:"✿",tier:"high",isNew:1,img:"images/p-kumkumadi.jpg",desc:"A traditional Ayurvedic facial oil for your self-care ritual.",query:"kumkumadi tailam face oil"},
+{name:"Herbal Ubtan Face Pack",cat:"self-care",sub:"Face Rituals",icon:"✾",tier:"high",img:"images/p-ubtan.jpg",desc:"A traditional herbal face pack for a weekend ritual.",query:"ubtan face pack herbal"},
+{name:"Lavender Bath Salts",cat:"self-care",sub:"Body & Bath",icon:"❀",tier:"high",img:"images/p-bathsalts.jpg",desc:"Turn an ordinary bath into an intentional pause.",query:"lavender bath salts"},
+{name:"Ayurvedic Massage Oil",cat:"self-care",sub:"Body & Bath",icon:"❧",tier:"high",img:"images/p-massageoil.jpg",desc:"A warm abhyanga-style oil for a nurturing self-massage.",query:"ayurvedic body massage oil abhyanga"},
+{name:"Lavender Eye Pillow",cat:"self-care",sub:"Body & Bath",icon:"☾",tier:"mid",img:"images/p-eyepillow.jpg",desc:"A soft, lightly weighted pillow for rest and wind-down.",query:"lavender eye pillow weighted"},
+
+{name:"Himalayan Salt Lamp",cat:"sacred-space",sub:"Lamps & Diyas",icon:"◭",tier:"mid",img:"images/p-saltlamp.jpg",desc:"A warm amber glow for your meditation corner.",query:"himalayan pink salt lamp"},
+{name:"Brass Diya",cat:"sacred-space",sub:"Lamps & Diyas",icon:"◒",tier:"mid",img:"images/p-diya.jpg",desc:"A classic oil lamp for evening prayer and intention-setting.",query:"brass diya for pooja"},
+{name:"Buddha Statue",cat:"sacred-space",sub:"Altar & Décor",icon:"☸",tier:"mid",img:"images/p-buddha.jpg",desc:"A peaceful focal point for your altar or meditation space.",query:"buddha statue for home decor meditation"},
+{name:"Brass Pooja Thali Set",cat:"sacred-space",sub:"Altar & Décor",icon:"✺",tier:"mid",isNew:1,img:"images/p-thali.jpg",desc:"A complete thali set for daily prayer and rituals.",query:"brass pooja thali set"},
+{name:"Copper Water Bottle",cat:"sacred-space",sub:"Daily Rituals",icon:"⚱",tier:"mid",img:"images/p-copperbottle.jpg",desc:"A traditional copper bottle for your morning water ritual.",query:"pure copper water bottle"},
+
+{name:"The 5 AM Club (Robin Sharma)",cat:"books",sub:"Self-Growth",icon:"▤",tier:"mid",pick:6,img:"images/p-book-5am.jpg",desc:"Robin Sharma's guide to owning your morning.",query:"The 5 AM Club Robin Sharma book"},
+{name:"You Can Heal Your Life (Louise Hay)",cat:"books",sub:"Healing",icon:"▤",tier:"mid",pick:13,img:"images/p-book-heal.jpg",desc:"Louise Hay's classic on affirmations and self-love.",query:"You Can Heal Your Life Louise Hay book"},
+{name:"The Power of Now",cat:"books",sub:"Spirituality",icon:"▤",tier:"mid",img:"images/p-book-now.jpg",desc:"Eckhart Tolle's widely read introduction to presence.",query:"The Power of Now Eckhart Tolle book"},
+{name:"The Secret",cat:"books",sub:"Spirituality",icon:"▤",tier:"mid",img:"images/p-book-secret.jpg",desc:"Rhonda Byrne's bestseller on the law of attraction.",query:"The Secret Rhonda Byrne book"},
+{name:"The Untethered Soul",cat:"books",sub:"Spirituality",icon:"▤",tier:"mid",img:"images/p-book-soul.jpg",desc:"Michael Singer on inner freedom and letting go.",query:"The Untethered Soul Michael Singer book"},
+{name:"Atomic Habits",cat:"books",sub:"Self-Growth",icon:"▤",tier:"mid",img:"images/p-book-habits.jpg",desc:"James Clear's practical guide to lasting habits.",query:"Atomic Habits James Clear book"},
+{name:"Ikigai",cat:"books",sub:"Self-Growth",icon:"▤",tier:"mid",img:"images/p-book-ikigai.jpg",desc:"The Japanese idea of a purposeful, joyful life.",query:"Ikigai Hector Garcia book"},
+{name:"Think Like a Monk",cat:"books",sub:"Self-Growth",icon:"▤",tier:"mid",img:"images/p-book-monk.jpg",desc:"Jay Shetty's guide to peace and purpose every day.",query:"Think Like a Monk Jay Shetty book"},
+{name:"Reiki for Beginners",cat:"books",sub:"Healing",icon:"▤",tier:"mid",isNew:1,img:"images/p-book-reiki.jpg",desc:"A friendly companion to deepen your Reiki learning.",query:"Reiki for beginners book"}
+];
+
+const PLACEHOLDER="YOUR_AMAZON_ASSOCIATES_TAG";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const catOf=id=>CATS.find(c=>c.id===id);
+function tagFor(cat){const t=((CONFIG.categoryTags[cat]||"").trim()||CONFIG.amazonTag||"").trim();return t&&t!==PLACEHOLDER?t:""}
+function amazonUrl(x){const tag=tagFor(x.cat),base="https://"+CONFIG.amazonDomain;const u=x.asin?base+"/dp/"+encodeURIComponent(x.asin):base+"/s?k="+encodeURIComponent(x.query);return u+(tag?(x.asin?"?":"&")+"tag="+encodeURIComponent(tag):"")}
+function trackClick(x){if(typeof gtag==="function")gtag("event","affiliate_click",{item_name:x.name,item_category:x.cat})}
+
+let saved=new Set();
+try{saved=new Set(JSON.parse(localStorage.getItem("soulfulSaved")||"[]"))}catch(e){}
+function persist(){try{localStorage.setItem("soulfulSaved",JSON.stringify([...saved]))}catch(e){}$("savedCount").textContent=saved.size}
+
+function card(x){
+ const i=items.indexOf(x),on=saved.has(x.name),url=amazonUrl(x);
+ const badge=x.pick?'<span class="badge">Top Pick</span>':x.isNew?'<span class="badge new">New</span>':"";
+ const pic=x.img?`<img src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy">`:`<span class="ph" aria-hidden="true">${x.icon}</span>`;
+ return `<article class="pc">${badge}<button class="heart${on?" on":""}" data-save="${i}" aria-label="${on?"Remove":"Save"} ${esc(x.name)}" aria-pressed="${on}"><svg><use href="#heart"/></svg></button>
+ <a class="pimg" href="${url}" target="_blank" rel="sponsored noopener noreferrer" data-go="${i}">${pic}</a>
+ <h3>${esc(x.name)}</h3><p>${esc(x.desc)}</p><span class="price">Check price on Amazon</span>
+ <a class="buy" href="${url}" target="_blank" rel="sponsored noopener noreferrer" data-go="${i}">Buy on Amazon ↗</a></article>`;
+}
+const byPick=(a,b)=>(a.pick||99)-(b.pick||99);
+
+/* static pieces */
+$("cats").innerHTML=CATS.map(c=>`<a class="cat" href="#${c.id}"><img src="${c.img}" alt="" loading="lazy">${esc(c.name).replace(" &amp; "," &amp;<br>")}</a>`).join("");
+$("dd").innerHTML=CATS.map(c=>`<a href="#${c.id}"><img src="${c.img}" alt="">${esc(c.name)}</a>`).join("");
+$("dcats").innerHTML=CATS.map(c=>`<a href="#${c.id}">${esc(c.name)}</a>`).join("");
+$("fcats").innerHTML=CATS.map(c=>`<a href="#${c.id}">${esc(c.name)}</a>`).join("");
+$("year").textContent=new Date().getFullYear();
+
+function renderHome(){
+ $("homePicks").innerHTML=items.filter(x=>x.pick&&x.pick<=6).sort(byPick).map(card).join("");
+ $("homeNew").innerHTML=items.filter(x=>x.isNew).slice(0,6).map(card).join("");
+}
+
+const PAGES={
+ "all":{title:"Shop Everything",tag:"Every tool in our collection, in one place",img:"images/hero-stilllife.jpg",filter:()=>true},
+ "top-picks":{title:"Rekha's Top Picks",tag:"Favourites chosen for our community",img:"images/cat-crystals.jpg",filter:x=>x.pick,sort:byPick},
+ "new-arrivals":{title:"New Arrivals",tag:"Fresh additions to the store",img:"images/cat-aromatherapy.jpg",filter:x=>x.isNew},
+ "saved":{title:"Your Saved Items",tag:"Tap the heart on any item to save it here",img:"images/cat-journals.jpg",filter:x=>saved.has(x.name)}
+};
+let route="home",sub="All",query="";
+
+function listConf(){
+ if(query)return {title:`Results for “${query}”`,tag:"Searching every collection",img:"images/hero-stilllife.jpg",crumb:"Search",
+  filter:x=>(x.name+" "+x.desc+" "+x.sub+" "+catOf(x.cat).name).toLowerCase().includes(query.toLowerCase())};
+ const c=catOf(route);
+ if(c)return {title:c.name,tag:c.tag,img:c.img,crumb:c.name,subs:c.subs,filter:x=>x.cat===c.id};
+ const p=PAGES[route];return {...p,crumb:p.title};
+}
+function renderList(){
+ const conf=listConf();
+ $("crumb").textContent=conf.crumb;$("lTitle").textContent=conf.title;$("lTag").textContent=conf.tag;$("lImg").src=conf.img;
+ let list=items.filter(conf.filter);
+ const subs=conf.subs||[...new Set(list.map(x=>catOf(x.cat).short))];
+ const key=conf.subs?"sub":"short";
+ if(!["All",...subs].includes(sub))sub="All";
+ $("chips").innerHTML=["All",...subs].map(s=>`<button class="chip${s===sub?" on":""}" data-sub="${esc(s)}">${esc(s)}</button>`).join("");
+ if(sub!=="All")list=list.filter(x=>(key==="sub"?x.sub:catOf(x.cat).short)===sub);
+ const s=$("sort").value;
+ if(s==="az")list.sort((a,b)=>a.name.localeCompare(b.name));else if(s==="za")list.sort((a,b)=>b.name.localeCompare(a.name));else if(conf.sort)list.sort(conf.sort);
+ $("count").textContent=list.length+" item"+(list.length===1?"":"s");
+ $("list").innerHTML=list.length?list.map(card).join(""):`<div class="empty">${route==="saved"?"No saved items yet. Tap the ♡ on any product to keep it here.":"Nothing found. Try another word or collection."}</div>`;
+}
+
+function show(){
+ const view=query?"list":route==="home"?"home":route==="about"?"about":"list";
+ $("vHome").hidden=view!=="home";$("vList").hidden=view!=="list";$("vAbout").hidden=view!=="about";
+ document.querySelectorAll(".nav a[data-r]").forEach(a=>a.classList.toggle("on",a.dataset.r===route&&!query));
+ if(view==="home")renderHome();else if(view==="list")renderList();
+}
+function go(){
+ const h=location.hash.slice(1);
+ route=(catOf(h)||PAGES[h]||h==="about")?h:"home";
+ sub="All";query="";$("q").value="";$("sort").value="featured";
+ $("drawer").classList.remove("open");
+ show();window.scrollTo(0,0);
+}
+
+/* events */
+document.addEventListener("click",e=>{
+ const h=e.target.closest("[data-save]");
+ if(h){const n=items[h.dataset.save].name;saved.has(n)?saved.delete(n):saved.add(n);persist();show();return}
+ const g=e.target.closest("[data-go]");if(g)trackClick(items[g.dataset.go]);
+ const c=e.target.closest("[data-sub]");if(c){sub=c.dataset.sub;renderList()}
+});
+$("sort").addEventListener("change",renderList);
+$("searchBtn").addEventListener("click",()=>{const b=$("sbar");b.hidden=!b.hidden;if(!b.hidden)$("q").focus()});
+$("q").addEventListener("input",e=>{query=e.target.value.trim();sub="All";show()});
+$("menuBtn").addEventListener("click",()=>$("drawer").classList.add("open"));
+$("ov").addEventListener("click",()=>$("drawer").classList.remove("open"));
+$("dnav").insertAdjacentHTML("afterbegin",'<input type="search" id="mq" placeholder="Search the store…" aria-label="Search products" style="height:46px;border:1px solid var(--line);border-radius:999px;padding:0 18px;margin-bottom:10px;font-size:16px">');
+$("mq").addEventListener("input",e=>{query=e.target.value.trim();sub="All";show()});
+$("mq").addEventListener("keydown",e=>{if(e.key==="Enter")$("drawer").classList.remove("open")});
+addEventListener("hashchange",go);
+addEventListener("claude:export",e=>e.detail.setRows("#list",items.map(x=>({Product:x.name,Category:catOf(x.cat).name,Type:x.sub,Link:amazonUrl(x)}))));
+persist();go();
+}
+</script>
+</body>
+</html>
