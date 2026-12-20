@@ -33,7 +33,7 @@ img{display:block;max-width:100%}
 .nav>a,.ddb{padding:8px 0;border:0;background:none;cursor:pointer;color:#fff;opacity:.92}
 .nav>a:hover,.ddb:hover,.nav a.on{opacity:1;color:#f7d79a}
 .ddw{position:relative}
-.dd{position:absolute;top:100%;left:-20px;width:560px;background:#fff;color:var(--ink);border-radius:14px;padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:4px;box-shadow:0 18px 50px #3a144340;opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+.dd{position:absolute;top:100%;left:50%;margin-left:-280px;width:560px;background:#fff;color:var(--ink);border-radius:14px;padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:4px;box-shadow:0 18px 50px #3a144340;opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
 .ddw:hover .dd,.ddw:focus-within .dd{opacity:1;visibility:visible;transform:none}
 .dd a{display:flex;align-items:center;gap:12px;padding:8px;border-radius:10px;font-size:14px}
 .dd a:hover{background:var(--lav)}
@@ -164,7 +164,8 @@ footer a:hover{color:#fff}
 .disc{border-top:1px solid #ffffff22;margin-top:34px;padding-top:18px;font-size:13px;color:#cdb8cf;line-height:1.7}
 .disc b{color:#fff}
 
-@media(max-width:1180px){.cat{width:calc((100% - 64px)/5)}.grid.six{grid-template-columns:repeat(3,minmax(0,1fr))}.nav{gap:20px}}
+.nav>a,.ddb{white-space:nowrap}
+@media(max-width:1180px){.cat{width:calc((100% - 64px)/5)}.grid.six{grid-template-columns:repeat(3,minmax(0,1fr))}.nav{gap:18px}.nav a[data-r=new-arrivals]{display:none}}
 @media(max-width:900px){
 .hd{background:#fffaf8;color:var(--ink);box-shadow:0 2px 12px #5a236614}
 .ib:hover{background:var(--lav)}.cnt{background:var(--plum);color:#fff}
@@ -184,6 +185,101 @@ footer a:hover{color:#fff}
 .fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}
 }
 @media(max-width:560px){.grid,.grid.six{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pc{padding:10px}.pc p{display:none}.cband{grid-template-columns:1.3fr 1fr;height:170px;min-height:0}.cband p{font-size:13px}.fg{grid-template-columns:1fr}.sec{padding-top:44px}}
+/* choose page */
+.choose{background:radial-gradient(ellipse at 80% 0,#fde9cf 0,#fde9cf00 45%),linear-gradient(160deg,#f3dde8,#ead5ee 45%,#f7e2d6);padding:44px 0 64px;min-height:calc(100vh - 74px)}
+.cwel{text-align:center;max-width:640px;margin:0 auto 30px}
+.cav{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 18%;margin:0 auto 12px;border:3px solid #fff;box-shadow:0 6px 18px #5a236630}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--plum2);font-weight:600;margin:0 0 6px}
+.cwel h1{font:600 clamp(30px,4vw,46px)/1.1 var(--serif);color:var(--deep);margin:0 0 10px}
+.cwel p{color:#4a3550;margin:0;font-size:16px}
+.ccards{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:980px;margin:0 auto}
+.ccard{background:#fffffff2;border:1px solid #fff;border-radius:22px;padding:26px 26px 30px;display:flex;flex-direction:column;align-items:center;text-align:center;box-shadow:0 18px 44px #5a236624;transition:.2s}
+.ccard:hover{transform:translateY(-4px);box-shadow:0 24px 54px #5a236638}
+.ccard.lucky{background:linear-gradient(170deg,#4a1a55,#6a2b75 55%,#7b3a88);color:#fff;border-color:#7b3a88}
+.cvis{height:190px;width:100%;display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:16px}
+.cvis.img{border-radius:14px;overflow:hidden}.cvis.img img{width:100%;height:100%;object-fit:cover}
+.cvis .orb{width:78px}.cvis .orb.big{width:118px}
+.ctag{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;background:var(--lav);color:var(--plum)}
+.lucky .ctag{background:#ffffff22;color:#f7d79a}
+.ccard h2{font:600 clamp(26px,2.8vw,34px)/1.15 var(--serif);margin:14px 0 8px;color:var(--deep)}
+.lucky h2{color:#fff}
+.ccard p{margin:0 0 22px;color:#4a3550;font-size:15px;max-width:40ch}
+.lucky p{color:#f1e3f1}
+.ccard .pill{margin-top:auto}
+/* gem orbs */
+.orb{display:inline-block;flex:none;width:86px;aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle at 30% 26%,#fff 0 5%,var(--c2) 24%,var(--c1) 72%,color-mix(in srgb,var(--c1) 60%,#000) 100%);box-shadow:0 10px 24px color-mix(in srgb,var(--c1) 45%,transparent),inset -6px -10px 18px #0003,inset 4px 6px 12px #ffffff55}
+.orb::after{content:"";position:absolute;left:22%;top:16%;width:26%;height:14%;border-radius:50%;background:#ffffffb0;filter:blur(2px);transform:rotate(-30deg)}
+.orb.xl{width:170px}.orb.sm{width:44px}
+/* lucky form */
+.lkgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;padding:10px 0 20px}
+.lkintro h1{font:600 clamp(32px,4vw,48px)/1.1 var(--serif);color:var(--deep);margin:0 0 12px}
+.lkintro p{font-size:16px;color:#4a3550}
+.how{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.how li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px 12px 44px;position:relative;font-size:14px;color:#4a3550}
+.how li::before{content:"\2726";position:absolute;left:16px;top:11px;color:var(--gold)}
+.how b{color:var(--deep)}
+.lkform{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;gap:16px;box-shadow:0 14px 34px #5a23661a}
+.lkform label{display:grid;gap:6px;font-weight:500;font-size:14px;color:var(--deep)}
+.lkform input{height:50px;border:1px solid var(--line);border-radius:12px;padding:0 16px;font-size:16px;background:var(--blush);outline:none;width:100%}
+.lkform input:focus{border-color:var(--plum2);background:#fff}
+.lkform fieldset{border:0;padding:0;margin:0}
+.lkform legend{font-weight:500;font-size:14px;color:var(--deep);margin-bottom:8px}
+.lkform legend small{color:var(--muted);font-weight:400}
+.fchips{display:flex;flex-wrap:wrap;gap:8px}
+.lkform .pill{justify-content:center;border:0;cursor:pointer;font-size:16px}
+.err{color:#b3261e;font-size:14px;margin:0;min-height:0}
+.err:empty{display:none}
+.priv{font-size:12px;color:var(--muted);margin:0;text-align:center}
+/* reading */
+.rhead{text-align:center;padding:8px 0 24px}
+.rhead h1{font:600 clamp(34px,4.4vw,52px)/1.1 var(--serif);color:var(--deep);margin:0 0 12px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0}
+.facts span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:#4a3550}
+.lhero{display:grid;grid-template-columns:260px 1fr;gap:34px;align-items:center;background:linear-gradient(140deg,#4a1a55,#6a2b75 60%,#7b3a88);color:#fff;border-radius:24px;padding:34px 38px;box-shadow:0 20px 50px #3a144340}
+.lvis{display:grid;place-items:center;height:230px;background:radial-gradient(circle,#ffffff2b 0,#ffffff00 65%)}
+.lab{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--plum2)}
+.lhero .lab{color:#f7d79a;font-size:13px}
+.lhero h2{font:600 clamp(34px,4vw,50px)/1.05 var(--serif);margin:6px 0 12px}
+.lhero p{color:#f1e3f1;margin:0 0 12px;font-size:15px}
+.lhero b{color:#fff}
+.care{background:#ffffff18;border-left:3px solid var(--gold2);padding:10px 14px;border-radius:8px;font-size:14px!important}
+.lucky3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.lucky3 span{background:#ffffff1c;border-radius:12px;padding:10px 12px;font-size:15px;text-align:center}
+.lucky3 b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#f7d79a;font-weight:600;margin-bottom:2px}
+.lhero .use{font-size:14px}
+.lhero .buy{display:inline-flex;padding:0 22px;margin-top:6px}
+.use{font-size:13px;color:#4a3550}
+.sec2{padding:46px 0 0}
+.minis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mini{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;gap:18px;align-items:flex-start}
+.mini h3{font:600 22px/1.2 var(--serif);color:var(--deep);margin:4px 0 6px}
+.mini p{margin:0 0 12px;font-size:14px;color:#4a3550}
+.mini em{color:var(--muted)}
+.mini .buy{display:inline-flex;padding:0 16px}
+.areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.acard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative}
+.acard.focus,.lhero.focus{outline:3px solid var(--gold2);outline-offset:3px}
+.ftag{position:absolute;top:12px;right:12px;background:linear-gradient(180deg,#f8d77a,#e9ae3c);color:var(--deep);font-size:11px;font-weight:600;padding:3px 10px;border-radius:999px}
+.ahd{display:flex;align-items:center;gap:8px;font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--plum);margin-bottom:14px}
+.aic{width:30px;height:30px;border-radius:50%;background:var(--lav);display:grid;place-items:center;font-size:15px}
+.acard h3{font:600 22px var(--serif);color:var(--deep);margin:14px 0 6px}
+.acard p{margin:0 0 10px;font-size:14px;color:#4a3550}
+.acard .buy{margin-top:auto;width:100%}
+.kit{margin-top:46px;background:var(--lav);border-radius:22px;padding:30px;text-align:center}
+.kit h2{font:600 30px var(--serif);color:var(--deep);margin:0 0 6px}
+.kit p{margin:0 0 18px;color:#4a3550}
+.kitrow{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-bottom:22px}
+.kitrow a{display:flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:6px 16px 6px 6px;font-weight:500;font-size:14px;box-shadow:0 4px 12px #5a236614}
+.kitrow a:hover{box-shadow:0 8px 20px #5a236628}
+.kitbtns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+.again{color:var(--plum);font-weight:600;border-bottom:1px solid var(--gold);padding-bottom:2px}
+.rdisc{text-align:center;font-size:12px;color:var(--muted);max-width:70ch;margin:22px auto 0}
+@media(max-width:900px){
+.ccards,.lkgrid{grid-template-columns:1fr}.cvis{height:150px}
+.lhero{grid-template-columns:1fr;text-align:center;padding:28px 20px}.lvis{height:190px}.orb.xl{width:140px}.lhero .buy{justify-content:center}
+.minis{grid-template-columns:1fr}.areas{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){.choose{padding:26px 0 44px}.ccard{padding:20px}.areas{grid-template-columns:1fr}.mini{flex-direction:column;align-items:center;text-align:center}.lkform{padding:20px}.lucky3 span{font-size:13px;padding:8px 6px}}
 </style>
 </head>
 <body>
@@ -195,9 +291,11 @@ footer a:hover{color:#fff}
 <header class="hd">
  <div class="wrap bar">
   <button class="ib menu" id="menuBtn" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
-  <a class="logo" href="#home" aria-label="The Soulful Store home"><svg style="color:#d9a94e"><use href="#lotus"/></svg><span><b>The Soulful Store</b><small>by Soulful Academy</small></span></a>
+  <a class="logo" href="#welcome" aria-label="The Soulful Store home"><svg style="color:#d9a94e"><use href="#lotus"/></svg><span><b>The Soulful Store</b><small>by Soulful Academy</small></span></a>
   <nav class="nav" aria-label="Main">
-   <a href="#home" data-r="home">Home</a>
+   <a href="#welcome" data-r="welcome">Home</a>
+   <a href="#lucky-stone" data-r="lucky-stone">Lucky Stone ✦</a>
+   <a href="#home" data-r="home">Shop</a>
    <div class="ddw"><button class="ddb" aria-haspopup="true">Shop by Category ▾</button><div class="dd" id="dd"></div></div>
    <a href="#top-picks" data-r="top-picks">Top Picks</a>
    <a href="#new-arrivals" data-r="new-arrivals">New Arrivals</a>
@@ -213,12 +311,64 @@ footer a:hover{color:#fff}
 
 <div class="drawer" id="drawer"><div class="ov" id="ov"></div>
  <nav aria-label="Mobile menu" id="dnav">
-  <a href="#home">Home</a><a href="#top-picks">Top Picks</a><a href="#new-arrivals">New Arrivals</a><a href="#all">Shop everything</a><a href="#saved">Saved items</a><a href="#about">About</a>
+  <a href="#welcome">Home</a><a href="#lucky-stone">Find My Lucky Stone ✦</a><a href="#home">Shop home</a><a href="#top-picks">Top Picks</a><a href="#new-arrivals">New Arrivals</a><a href="#all">Shop everything</a><a href="#saved">Saved items</a><a href="#about">About</a>
   <h4>Shop by category</h4><div id="dcats" style="display:grid"></div>
  </nav>
 </div>
 
 <main>
+<!-- CHOOSE (landing) -->
+<div id="vChoose" hidden>
+ <section class="choose"><div class="wrap">
+  <div class="cwel"><img class="cav" src="images/rekha.jpg" alt="Rekha Babulkar"><p class="eyebrow">Welcome to The Soulful Store</p><h1>What are you looking for today?</h1><p>Choose your path. You can always come back and try the other one.</p></div>
+  <div class="ccards">
+   <a class="ccard lucky" href="#lucky-stone">
+    <div class="cvis"><span class="orb" style="--c1:#cf7f08;--c2:#f9d76f" aria-hidden="true"></span><span class="orb big" style="--c1:#5e3296;--c2:#b48be0" aria-hidden="true"></span><span class="orb" style="--c1:#dc7a9a;--c2:#fcd6e2" aria-hidden="true"></span></div>
+    <span class="ctag">Free personal reading</span>
+    <h2>Find My Lucky Stone</h2>
+    <p>Share your name and birth date. Discover your lucky stone, birthstone and numerology crystals, plus the right crystal for money, abundance, career, love, health and mindset.</p>
+    <span class="pill gold">Find my stone →</span>
+   </a>
+   <a class="ccard" href="#home">
+    <div class="cvis img"><img src="images/hero-stilllife.jpg" alt=""></div>
+    <span class="ctag">Hand-picked by Rekha</span>
+    <h2>Explore Everything Else</h2>
+    <p>Browse crystals, Reiki tools, oracle cards, journals, aromatherapy, meditation essentials and books, all on Amazon.</p>
+    <span class="pill">Explore the store →</span>
+   </a>
+  </div>
+ </div></section>
+</div>
+
+<!-- LUCKY STONE FORM -->
+<div id="vLucky" hidden><div class="wrap">
+ <div class="crumb"><a href="#welcome">Home</a> › Find My Lucky Stone</div>
+ <div class="lkgrid">
+  <div class="lkintro">
+   <p class="eyebrow">Free personal crystal reading</p>
+   <h1>Find My Lucky Stone</h1>
+   <p>Your birth date and your name carry a pattern. Using four time-honoured traditions, we match the crystals that support you in every area of life.</p>
+   <ul class="how">
+    <li><b>Vedic numerology (Mulank)</b> from your birth day gives your lucky stone, number, colour and day</li>
+    <li><b>Birthstone</b> from your birth month</li>
+    <li><b>Life Path &amp; Name numbers</b> from your full birth date and the letters of your name</li>
+    <li><b>Zodiac element</b> chooses your crystal for abundance, money, mindset, health, career and love</li>
+   </ul>
+  </div>
+  <form id="lkForm" class="lkform" novalidate>
+   <label>Your name<input name="name" required autocomplete="name" placeholder="e.g. Priya Sharma"></label>
+   <label>Date of birth<input name="dob" type="date" required min="1900-01-01"></label>
+   <label>Email address<input name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
+   <fieldset><legend>What do you want most right now? <small>(optional)</small></legend><div class="fchips" id="fchips"></div></fieldset>
+   <p class="err" id="lkErr" role="alert"></p>
+   <button class="pill gold" type="submit">Reveal my stones ✦</button>
+   <p class="priv" id="lkPriv"></p>
+  </form>
+ </div>
+</div></div>
+
+<!-- READING -->
+<div id="vReading" hidden><div class="wrap" id="rd"></div></div>
 <!-- HOME -->
 <div id="vHome">
  <section class="hero">
@@ -307,10 +457,10 @@ footer a:hover{color:#fff}
 
 <footer><div class="wrap">
  <div class="fg">
-  <div><a class="logo" href="#home"><svg style="color:#e3b45c"><use href="#lotus"/></svg><span><b style="color:#fff">The Soulful Store</b><small>by Soulful Academy</small></span></a>
+  <div><a class="logo" href="#welcome"><svg style="color:#e3b45c"><use href="#lotus"/></svg><span><b style="color:#fff">The Soulful Store</b><small>by Soulful Academy</small></span></a>
    <p>Handpicked tools, books and wellness essentials for your healing, growth and transformation journey, with Rekha Babulkar and the Soulful Academy community.</p></div>
   <div><h4>Shop</h4><div class="fl" id="fcats"></div></div>
-  <div><h4>Explore</h4><div class="fl"><a href="#top-picks">Top Picks</a><a href="#new-arrivals">New Arrivals</a><a href="#all">Shop everything</a><a href="#saved">Saved items</a><a href="#about">About</a></div></div>
+  <div><h4>Explore</h4><div class="fl"><a href="#lucky-stone">Find My Lucky Stone</a><a href="#top-picks">Top Picks</a><a href="#new-arrivals">New Arrivals</a><a href="#all">Shop everything</a><a href="#saved">Saved items</a><a href="#about">About</a></div></div>
  </div>
  <div class="disc"><b>As an Amazon Associate, Soulful Academy earns from qualifying purchases.</b> Some links on this website are affiliate links. If you buy through them, Soulful Academy may earn a commission at no extra cost to you. Prices, availability and delivery are set by Amazon and its sellers.<br>© <span id="year"></span> Soulful Academy. All rights reserved.</div>
 </div></footer>
@@ -328,6 +478,9 @@ footer a:hover{color:#fff}
 const CONFIG={
   amazonTag:"myaurabliss20-21",
   amazonDomain:"www.amazon.in",
+  /* leadWebhook: optional URL (e.g. a Pabbly or Google Sheet webhook) that receives each
+     Lucky Stone visitor's name, email and birth date. "" = details stay in the browser only. */
+  leadWebhook:"",
   categoryTags:{"crystals":"","reiki":"","oracle-cards":"","journals":"","aromatherapy":"","meditation":"","self-care":"","sacred-space":"","books":""}
 };
 
@@ -480,24 +633,178 @@ function renderList(){
 }
 
 function show(){
- const view=query?"list":route==="home"?"home":route==="about"?"about":"list";
+ const own={home:"home",about:"about",welcome:"choose","lucky-stone":"lucky","my-reading":"reading"};
+ const view=query?"list":own[route]||"list";
  $("vHome").hidden=view!=="home";$("vList").hidden=view!=="list";$("vAbout").hidden=view!=="about";
+ $("vChoose").hidden=view!=="choose";$("vLucky").hidden=view!=="lucky";$("vReading").hidden=view!=="reading";
+ if(view==="reading")$("rd").innerHTML=renderReading(lastReading);
  document.querySelectorAll(".nav a[data-r]").forEach(a=>a.classList.toggle("on",a.dataset.r===route&&!query));
  if(view==="home")renderHome();else if(view==="list")renderList();
 }
 function go(){
  const h=location.hash.slice(1);
- route=(catOf(h)||PAGES[h]||h==="about")?h:"home";
+ route=(catOf(h)||PAGES[h]||["about","home","lucky-stone","my-reading"].includes(h))?h:"welcome";
+ if(route==="my-reading"&&!lastReading)route="lucky-stone";
  sub="All";query="";$("q").value="";$("sort").value="featured";
  $("drawer").classList.remove("open");
  show();window.scrollTo(0,0);
 }
+
+/* ================= FIND MY LUCKY STONE =================
+   Traditions used: modern birthstone list (birth month), Vedic numerology Mulank
+   (birth day -> ruling planet -> navaratna gem + gentle everyday crystal), Pythagorean
+   Life Path (full birth date) and Name number (letters), Western zodiac element
+   (chooses the crystal for each area of life). */
+const STONES={
+ garnet:{n:"Garnet",c:["#7d1426","#c8394c"],m:"Grounding, protection and steady commitment.",q:"natural garnet crystal bracelet"},
+ amethyst:{n:"Amethyst",c:["#5e3296","#b48be0"],m:"Calm, intuition and peaceful sleep.",q:"natural amethyst crystal"},
+ aquamarine:{n:"Aquamarine",c:["#3f9fb8","#c4ecf3"],m:"Courage, calm and clear communication.",q:"natural aquamarine crystal bracelet"},
+ clearquartz:{n:"Clear Quartz",c:["#9fb0bf","#ffffff"],m:"The \u201cmaster healer\u201d that brings clarity and amplifies every intention.",q:"natural clear quartz crystal"},
+ aventurine:{n:"Green Aventurine",c:["#22804f","#8fd3a8"],m:"Known as the \u201cstone of opportunity\u201d for luck, growth and fresh chances.",q:"natural green aventurine bracelet"},
+ moonstone:{n:"Moonstone",c:["#9aa6c2","#f6f3ff"],m:"Emotional balance, intuition and new beginnings.",q:"natural rainbow moonstone bracelet"},
+ carnelian:{n:"Carnelian",c:["#b23d14","#f39a5b"],m:"Courage, motivation and creative fire.",q:"natural carnelian crystal bracelet"},
+ peridot:{n:"Peridot",c:["#6f961a","#d6ee72"],m:"Positivity, letting go of the past and opening to abundance.",q:"natural peridot crystal bracelet"},
+ lapis:{n:"Lapis Lazuli",c:["#183383","#5577dd"],m:"Wisdom, truth and confident self-expression.",q:"natural lapis lazuli bracelet"},
+ tourmaline:{n:"Tourmaline",c:["#b8467b","#6fb07c"],m:"Creativity, compassion and gentle protection.",q:"natural multi tourmaline bracelet"},
+ citrine:{n:"Citrine",c:["#cf7f08","#f9d76f"],m:"The \u201cmerchant\u2019s stone\u201d of joy, success and abundance.",q:"natural citrine crystal"},
+ turquoise:{n:"Turquoise",c:["#16918f","#7fdccf"],m:"Protection, healing and good fortune on your journey.",q:"natural turquoise bracelet"},
+ sunstone:{n:"Sunstone",c:["#c4541f","#f7b46b"],m:"Confidence, leadership and the warmth of the Sun.",q:"natural sunstone crystal bracelet"},
+ blacktourmaline:{n:"Black Tourmaline",c:["#141418","#5d5d68"],m:"Strong protection and grounding against negative energy.",q:"natural black tourmaline crystal"},
+ rosequartz:{n:"Rose Quartz",c:["#dc7a9a","#fcd6e2"],m:"Unconditional love, self-love and gentle heart healing.",q:"natural rose quartz crystal"},
+ tigereye:{n:"Tiger\u2019s Eye",c:["#7a4810","#d9a640"],m:"Focus, willpower and confident decisions.",q:"natural tiger eye bracelet"},
+ pyrite:{n:"Pyrite",c:["#7c6a38","#eedb92"],m:"\u201cFool\u2019s gold\u201d, kept to attract wealth and prosperity.",q:"natural pyrite crystal"},
+ hematite:{n:"Hematite",c:["#2f3237","#a3a9b1"],m:"Grounding, stability and steady focus.",q:"natural hematite bracelet"},
+ labradorite:{n:"Labradorite",c:["#24455f","#86c0d0"],m:"Intuition, inner magic and transformation.",q:"natural labradorite crystal"},
+ selenite:{n:"Selenite",c:["#c9c9c0","#ffffff"],m:"Pure, high-vibration light that cleanses your energy.",q:"natural selenite crystal"},
+ jade:{n:"Green Jade",c:["#24704a","#82caa0"],m:"An ancient symbol of prosperity, harmony and long life.",q:"natural green jade bracelet"},
+ smoky:{n:"Smoky Quartz",c:["#4f3d2f","#ae977f"],m:"Releases stress and grounds a busy mind.",q:"natural smoky quartz crystal"},
+ fluorite:{n:"Fluorite",c:["#54489f","#86d4bb"],m:"Focus, order and mental clarity.",q:"natural fluorite crystal"},
+ mossagate:{n:"Moss Agate",c:["#38623a","#b0cd9f"],m:"Gentle renewal, patience and a connection to nature.",q:"natural moss agate crystal"},
+ rhodonite:{n:"Rhodonite",c:["#a73a57","#ec9eac"],m:"Forgiveness, emotional healing and kind love.",q:"natural rhodonite bracelet"}
+};
+const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const BIRTH=[
+ {s:"garnet",t:"Garnet"},{s:"amethyst",t:"Amethyst"},{s:"aquamarine",t:"Aquamarine & Bloodstone"},
+ {s:"clearquartz",t:"Diamond",note:"Clear Quartz is the gentle, affordable crystal traditionally used in place of diamond."},
+ {s:"aventurine",t:"Emerald",note:"Green Aventurine carries emerald\u2019s green heart energy at a gentle price."},
+ {s:"moonstone",t:"Pearl & Moonstone"},
+ {s:"carnelian",t:"Ruby",note:"Carnelian shares ruby\u2019s warm, fiery energy."},
+ {s:"peridot",t:"Peridot"},
+ {s:"lapis",t:"Sapphire",note:"Lapis Lazuli is the deep-blue everyday stone for sapphire\u2019s wisdom."},
+ {s:"tourmaline",t:"Opal & Tourmaline"},{s:"citrine",t:"Topaz & Citrine"},{s:"turquoise",t:"Turquoise & Tanzanite"}
+];
+const MULANK={
+ 1:{p:"Sun (Surya)",g:"Ruby (Manik)",s:"sunstone",col:"Gold & orange",day:"Sunday"},
+ 2:{p:"Moon (Chandra)",g:"Pearl (Moti)",s:"moonstone",col:"White & cream",day:"Monday"},
+ 3:{p:"Jupiter (Guru)",g:"Yellow Sapphire (Pukhraj)",s:"citrine",col:"Yellow",day:"Thursday"},
+ 4:{p:"Rahu",g:"Hessonite (Gomed)",s:"blacktourmaline",col:"Blue & grey",day:"Saturday",care:1},
+ 5:{p:"Mercury (Budh)",g:"Emerald (Panna)",s:"aventurine",col:"Green",day:"Wednesday"},
+ 6:{p:"Venus (Shukra)",g:"Diamond (Heera)",s:"rosequartz",col:"Pink & white",day:"Friday"},
+ 7:{p:"Ketu",g:"Cat\u2019s Eye (Lehsunia)",s:"tigereye",col:"Smoky & multicolour",day:"Tuesday",care:1},
+ 8:{p:"Saturn (Shani)",g:"Blue Sapphire (Neelam)",s:"amethyst",col:"Dark blue & black",day:"Saturday",care:1},
+ 9:{p:"Mars (Mangal)",g:"Red Coral (Moonga)",s:"carnelian",col:"Red",day:"Tuesday"}
+};
+const NUM={
+ 1:{t:"The Leader",s:"carnelian"},2:{t:"The Peacemaker",s:"moonstone"},3:{t:"The Creator",s:"citrine"},
+ 4:{t:"The Builder",s:"hematite"},5:{t:"The Free Spirit",s:"aquamarine"},6:{t:"The Nurturer",s:"rosequartz"},
+ 7:{t:"The Seeker",s:"amethyst"},8:{t:"The Achiever",s:"pyrite"},9:{t:"The Humanitarian",s:"lapis"},
+ 11:{t:"The Intuitive (Master 11)",s:"labradorite"},22:{t:"The Master Builder (22)",s:"clearquartz"},33:{t:"The Master Teacher (33)",s:"selenite"}
+};
+const ZOD=[ /* [name, startMonth, startDay, element, stone] in calendar order */
+ ["Capricorn",1,1,"earth","garnet"],["Aquarius",1,20,"air","amethyst"],["Pisces",2,19,"water","aquamarine"],
+ ["Aries",3,21,"fire","carnelian"],["Taurus",4,20,"earth","rosequartz"],["Gemini",5,21,"air","tigereye"],
+ ["Cancer",6,21,"water","moonstone"],["Leo",7,23,"fire","sunstone"],["Virgo",8,23,"earth","aventurine"],
+ ["Libra",9,23,"air","lapis"],["Scorpio",10,23,"water","labradorite"],["Sagittarius",11,22,"fire","turquoise"],["Capricorn",12,22,"earth","garnet"]
+];
+const ELEM={fire:"Fire",earth:"Earth",air:"Air",water:"Water"};
+const ELTXT={fire:"bold, warm and action-led",earth:"steady, practical and grounded",air:"quick, curious and idea-led",water:"deep, intuitive and feeling-led"};
+const AREAS=[
+ {k:"luck",t:"Luck",ic:"\u2727"},
+ {k:"abundance",t:"Abundance",ic:"\u2741",use:"Keep it on your altar or beside your gratitude journal, and hold it while you write three things you are thankful for.",el:{fire:"citrine",earth:"aventurine",air:"peridot",water:"moonstone"}},
+ {k:"money",t:"Money",ic:"\u20b9",use:"Keep it in your wallet, cash box or on your work desk, ideally in the north of your home or office.",el:{fire:"pyrite",earth:"jade",air:"citrine",water:"aventurine"}},
+ {k:"mindset",t:"Mindset",ic:"\u273a",use:"Hold it for two minutes during morning meditation and set one clear intention for the day.",el:{fire:"clearquartz",earth:"smoky",air:"fluorite",water:"amethyst"}},
+ {k:"health",t:"Health & Wellbeing",ic:"\u2764",use:"Keep it by your bed or in your pocket, and take five slow breaths while holding it.",el:{fire:"carnelian",earth:"mossagate",air:"clearquartz",water:"aquamarine"}},
+ {k:"career",t:"Career",ic:"\u2605",use:"Keep it on your work desk, or wear it as a bracelet on interview and meeting days.",el:{fire:"tigereye",earth:"garnet",air:"lapis",water:"labradorite"}},
+ {k:"relationship",t:"Love & Relationships",ic:"\u2665",use:"Keep it in your bedroom or wear it close to your heart as a pendant.",el:{fire:"garnet",earth:"rosequartz",air:"rhodonite",water:"rosequartz"}}
+];
+const reduce=n=>{while(n>9&&n!==11&&n!==22&&n!==33)n=String(n).split("").reduce((a,b)=>a+ +b,0);return n};
+function zodiacOf(m,d){let z=ZOD[0];for(const r of ZOD)if(m>r[1]||(m===r[1]&&d>=r[2]))z=r;return {name:z[0],el:z[3],s:z[4]}}
+function nameNumber(name){const L=name.toUpperCase().replace(/[^A-Z]/g,"");if(!L)return null;return reduce([...L].reduce((a,ch)=>a+((ch.charCodeAt(0)-65)%9)+1,0))}
+function reading(r){
+ const [y,m,d]=r.dob.split("-").map(Number);
+ const mul=((d-1)%9)+1, mk=MULANK[mul];
+ const lp=reduce(r.dob.replace(/\D/g,"").split("").reduce((a,b)=>a+ +b,0));
+ const nn=nameNumber(r.name), z=zodiacOf(m,d);
+ return {y,m,d,mul,mk,lp,nn,z,birth:BIRTH[m-1]};
+}
+const ord=n=>n+((n%10===1&&n!==11)?"st":(n%10===2&&n!==12)?"nd":(n%10===3&&n!==13)?"rd":"th");
+const orb=(k,cls="")=>{const s=STONES[k];return `<span class="orb ${cls}" style="--c1:${s.c[0]};--c2:${s.c[1]}" aria-hidden="true"></span>`};
+const stoneUrl=k=>amazonUrl({cat:"crystals",query:STONES[k].q});
+const buyBtn=k=>`<a class="buy" href="${stoneUrl(k)}" target="_blank" rel="sponsored noopener noreferrer" data-stone="${k}">Buy ${esc(STONES[k].n)} on Amazon \u2197</a>`;
+function fmtDate(R){return R.d+" "+MONTHS[R.m-1]+" "+R.y}
+
+function renderReading(r){
+ const R=reading(r), first=esc(r.name.trim().split(/\s+/)[0]||r.name), mk=R.mk, lucky=mk.s, focus=r.focus||"";
+ const mini=(lab,k,line)=>`<article class="mini">${orb(k)}<div><span class="lab">${lab}</span><h3>${esc(STONES[k].n)}</h3><p>${line}</p>${buyBtn(k)}</div></article>`;
+ const minis=[
+  mini("Birthstone \u00b7 "+MONTHS[R.m-1],R.birth.s,esc(STONES[R.birth.s].m)+(R.birth.note?" "+esc(R.birth.note):" ")+` <em>Traditional stone: ${esc(R.birth.t)}.</em>`),
+  mini("Life Path "+R.lp+" \u00b7 "+NUM[R.lp].t,NUM[R.lp].s,esc(STONES[NUM[R.lp].s].m)+" Your Life Path comes from adding every digit of your birth date."),
+  R.nn?mini("Name Number "+R.nn+" \u00b7 "+NUM[R.nn].t,NUM[R.nn].s,esc(STONES[NUM[R.nn].s].m)+" Your Name Number comes from the letters of your name."):"",
+  mini("Zodiac \u00b7 "+R.z.name+" ("+ELEM[R.z.el]+")",R.z.s,esc(STONES[R.z.s].m)+` As a ${ELEM[R.z.el]} sign, your energy is ${ELTXT[R.z.el]}.`)
+ ].join("");
+ let areas=AREAS.filter(a=>a.k!=="luck");
+ if(focus&&focus!=="luck")areas=[...areas.filter(a=>a.k===focus),...areas.filter(a=>a.k!==focus)];
+ const acards=areas.map(a=>{const k=a.el[R.z.el],s=STONES[k];return `<article class="acard${a.k===focus?" focus":""}">${a.k===focus?'<span class="ftag">Your focus</span>':""}
+  <div class="ahd"><span class="aic" aria-hidden="true">${a.ic}</span><span>${a.t}</span></div>${orb(k)}<h3>${esc(s.n)}</h3>
+  <p>${esc(s.m)} Chosen for your ${ELEM[R.z.el]} energy.</p><p class="use"><b>How to use:</b> ${esc(a.use)}</p>${buyBtn(k)}</article>`}).join("");
+ const kit=[...new Set([lucky,R.birth.s,NUM[R.lp].s,...areas.map(a=>a.el[R.z.el])])];
+ const share=encodeURIComponent(`My lucky stone is ${STONES[lucky].n} \u2728 Find yours free at ${location.href.split("#")[0]}#lucky-stone`);
+ return `<div class="crumb"><a href="#welcome">Home</a> \u203a <a href="#lucky-stone">Find My Lucky Stone</a> \u203a Your reading</div>
+ <section class="rhead"><p class="eyebrow">Your personal crystal reading</p><h1>Namaste, ${first}</h1>
+  <p class="facts"><span>Born ${fmtDate(R)}</span><span>${R.z.name} \u00b7 ${ELEM[R.z.el]}</span><span>Mulank ${R.mul}</span><span>Life Path ${R.lp}</span>${R.nn?`<span>Name Number ${R.nn}</span>`:""}</p></section>
+ <section class="lhero${focus==="luck"?" focus":""}">
+  <div class="lvis">${orb(lucky,"xl")}</div>
+  <div><span class="lab">\u2727 Your Lucky Stone</span><h2>${esc(STONES[lucky].n)}</h2>
+   <p>You were born on the ${ord(R.d)}, so your Vedic birth number (Mulank) is <b>${R.mul}</b>, ruled by <b>${mk.p}</b>. Its traditional navaratna gem is <b>${esc(mk.g)}</b>. ${esc(STONES[lucky].n)} is the gentle everyday crystal that carries the same energy.</p>
+   ${mk.care?`<p class="care">Traditional ${esc(mk.g)} is a powerful gem that astrologers advise wearing only after a personal chart reading. ${esc(STONES[lucky].n)} is a safe crystal to start with.</p>`:""}
+   <div class="lucky3"><span><b>Lucky number</b>${R.mul}</span><span><b>Lucky colour</b>${mk.col}</span><span><b>Lucky day</b>${mk.day}</span></div>
+   <p class="use"><b>How to use:</b> Wear it as a bracelet on your right wrist or as a pendant, starting on a ${mk.day}. Cleanse it under the full moon each month and set your intention while holding it.</p>
+   ${buyBtn(lucky)}</div>
+ </section>
+ <section class="sec2"><div class="st"><h2>Your Personal Stones</h2><div class="star">\u2726</div><p>From your birth month, your numbers and your zodiac sign</p></div><div class="minis">${minis}</div></section>
+ <section class="sec2"><div class="st"><h2>Your Crystal for Every Area of Life</h2><div class="star">\u2726</div><p>Chosen for your ${ELEM[R.z.el]} energy as a ${R.z.name}</p></div><div class="areas">${acards}</div></section>
+ <section class="kit"><h2>Your Crystal Kit</h2><p>Start with your lucky stone, then add the one for the area you most want to grow.</p>
+  <div class="kitrow">${kit.map(k=>`<a href="${stoneUrl(k)}" target="_blank" rel="sponsored noopener noreferrer" data-stone="${k}">${orb(k,"sm")}<span>${esc(STONES[k].n)}</span></a>`).join("")}</div>
+  <div class="kitbtns"><a class="pill" href="https://wa.me/?text=${share}" target="_blank" rel="noopener">Share my lucky stone on WhatsApp</a><a class="pill gold" href="#home">Explore the full store \u2192</a><a class="again" href="#lucky-stone">Do another reading</a></div></section>
+ <p class="rdisc">Crystal and numerology guidance is shared from spiritual tradition to support your intentions and wellbeing. It does not replace medical, financial or professional advice.</p>`;
+}
+
+/* lucky-stone form */
+const FOCI=AREAS.map(a=>[a.k,a.t.split(" ")[0]]);
+let focusPick="";
+$("fchips").innerHTML=FOCI.map(([k,t])=>`<button type="button" class="chip" data-focus="${k}" aria-pressed="false">${t}</button>`).join("");
+$("fchips").addEventListener("click",e=>{const b=e.target.closest("[data-focus]");if(!b)return;focusPick=focusPick===b.dataset.focus?"":b.dataset.focus;
+ $("fchips").querySelectorAll("[data-focus]").forEach(x=>{const on=x.dataset.focus===focusPick;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on)})});
+$("lkPriv").textContent=CONFIG.leadWebhook?"By continuing, you agree to receive your reading and occasional updates from Soulful Academy by email. You can unsubscribe at any time.":"Your details are used only to prepare your reading on this page.";
+$("lkForm").querySelector("[name=dob]").max=new Date().toISOString().slice(0,10);
+$("lkForm").addEventListener("submit",e=>{
+ e.preventDefault();const f=e.target,name=f.name.value.trim(),dob=f.dob.value,email=f.email.value.trim();
+ const y=+dob.slice(0,4);let err="";
+ if(!name)err="Please enter your name.";else if(!dob||y<1900||y>new Date().getFullYear())err="Please choose your date of birth.";else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))err="Please enter a valid email address.";
+ $("lkErr").textContent=err;if(err)return;
+ const r={name,dob,focus:focusPick};
+ if(CONFIG.leadWebhook){const R=reading(r);try{fetch(CONFIG.leadWebhook,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({name,email,dob,focus:focusPick,lucky_stone:STONES[R.mk.s].n,mulank:R.mul,life_path:R.lp,zodiac:R.z.name,source:"soulful-store lucky-stone"})})}catch(x){}}
+ try{localStorage.setItem("soulfulReading",JSON.stringify(r))}catch(x){}
+ lastReading=r;location.hash="my-reading";
+});
+let lastReading=null;try{lastReading=JSON.parse(localStorage.getItem("soulfulReading")||"null")}catch(e){}
 
 /* events */
 document.addEventListener("click",e=>{
  const h=e.target.closest("[data-save]");
  if(h){const n=items[h.dataset.save].name;saved.has(n)?saved.delete(n):saved.add(n);persist();show();return}
  const g=e.target.closest("[data-go]");if(g)trackClick(items[g.dataset.go]);
+ const st=e.target.closest("[data-stone]");if(st)trackClick({name:STONES[st.dataset.stone].n,cat:"lucky-stone"});
  const c=e.target.closest("[data-sub]");if(c){sub=c.dataset.sub;renderList()}
 });
 $("sort").addEventListener("change",renderList);
