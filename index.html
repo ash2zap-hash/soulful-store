@@ -495,6 +495,9 @@ footer p,footer a{color:#d6ccc1}
 .mrow{grid-template-columns:46px 190px 1fr}
 @media(max-width:900px){.sto.xl{max-width:240px}}
 @media(max-width:900px){.mrow{grid-template-columns:46px 1fr}}
+.rcard .buy.sm{display:inline-flex;min-height:38px;padding:0 16px;font-size:13px;border-radius:999px}
+.rmore{margin-top:10px;font-size:13px}
+.rcard>a{flex:none;transition:.2s}.rcard>a:hover{transform:translateY(-2px)}
 @media(max-width:560px){.rcard .sto{width:120px}}
 </style>
 </head>
@@ -1009,7 +1012,7 @@ function renderReading(r){
   :`You were born on the ${ord(R.d)}, so your Vedic birth number (Mulank) is <b>${R.mul}</b>, ruled by <b>${mk.p}</b>, the planet of ${PLANET[R.mul]}. Its traditional navaratna gem is <b>${esc(mk.g)}</b>, and <b>${esc(P.n)}</b> is the gentle everyday crystal that carries the same energy.`;
  const use=fa?fa.use:(wrist?`Wear it on your left wrist every day, starting on a ${mk.day}.`:`Keep it close to you, on your bedside or work desk, starting on a ${mk.day}.`);
  const cleanse=NOWATER.has(pick)?"Do not wash it: hold it in the smoke of dhoop or sage for a minute, or leave it on a windowsill in moonlight overnight":"Rinse it for a few seconds under running water, or hold it in the smoke of dhoop or sage, then leave it in moonlight overnight";
- const card=(lab,k,body,extra)=>`<article class="rcard">${orb(k)}<div><span class="lab">${lab}</span><h3>${esc(STONES[k].n)}</h3><p>${body}</p>${extra||""}</div></article>`;
+ const card=(lab,k,body,extra)=>`<article class="rcard"><a href="${stoneUrl(k)}" target="_blank" rel="sponsored noopener noreferrer" data-stone="${k}">${orb(k)}</a><div><span class="lab">${lab}</span><h3>${esc(STONES[k].n)}</h3><p>${body}</p><a class="buy sm" href="${stoneUrl(k)}" target="_blank" rel="sponsored noopener noreferrer" data-stone="${k}">Buy ${esc(productOf(k))} on Amazon \u2197</a>${extra?`<div class="rmore">${extra}</div>`:""}</div></article>`;
  const cards=[
   pick!==lucky?card("Lucky Stone \u00b7 Mulank "+R.mul,lucky,`Ruled by ${mk.p}, the planet of ${PLANET[R.mul]}. Traditional gem: ${esc(mk.g)}. ${esc(STONES[lucky].m)}`+(mk.care?` <em>${esc(mk.g)} itself should be worn only after a personal chart reading.</em>`:"")):"",
   card("Birthstone \u00b7 "+MONTHS[R.m-1],R.birth.s,esc(STONES[R.birth.s].m)+(R.birth.note?" "+esc(R.birth.note):"")+` <em>Traditional stone: ${esc(R.birth.t)}.</em>`,moreLink(R.birth.s,"See options for your birthstone")),
