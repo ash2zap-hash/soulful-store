@@ -491,7 +491,7 @@ footer p,footer a{color:#d6ccc1}
 .pickc .lvis{height:auto;background:none;display:grid;place-items:center;transition:.2s}
 .pickc .lvis:hover{transform:translateY(-3px)}
 @media(min-width:901px){.pickc{grid-template-columns:300px 1fr}}
-.sto.mini{width:46px;border-radius:9px;box-shadow:none}
+.sto.thumb{width:46px;border-radius:9px;box-shadow:none}
 .mrow{grid-template-columns:46px 190px 1fr}
 @media(max-width:900px){.sto.xl{max-width:240px}}
 @media(max-width:900px){.mrow{grid-template-columns:46px 1fr}}
@@ -1019,7 +1019,7 @@ function renderReading(r){
  ].join("");
  let areas=AREAS.filter(a=>a.el);
  if(fa)areas=[fa,...areas.filter(a=>a!==fa)];
- const map=areas.map(a=>{const k=a.el[R.z.el];return `<div class="mrow${a===fa?" on":""}">${orb(k,"mini")}<div><b>${a.t}</b><small>${esc(STONES[k].n)}</small></div><p>${esc(a.use)}</p></div>`}).join("");
+ const map=areas.map(a=>{const k=a.el[R.z.el];return `<div class="mrow${a===fa?" on":""}">${orb(k,"thumb")}<div><b>${a.t}</b><small>${esc(STONES[k].n)}</small></div><p>${esc(a.use)}</p></div>`}).join("");
  const share=encodeURIComponent(`My Soulful crystal is ${P.n} \u2728 Find yours free at ${location.href.split("#")[0]}#lucky-stone`);
  const buyBig=`<a class="buy big" href="${stoneUrl(pick)}" target="_blank" rel="sponsored noopener noreferrer" data-stone="${pick}">Buy my ${esc(productOf(pick))} on Amazon \u2197</a>`;
  return `<div class="crumb"><a href="#home">Home</a> \u203a <a href="#lucky-stone">Find My Lucky Stone</a> \u203a Your reading</div>
