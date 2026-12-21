@@ -485,6 +485,17 @@ footer p,footer a{color:#d6ccc1}
 .mrow p{margin:0;font-size:13.5px;color:#cbbfb3}
 @media(max-width:900px){.rcards{grid-template-columns:1fr}.mrow{grid-template-columns:40px 1fr}.mrow p{grid-column:2}.pickc .ben{text-align:left;max-width:340px;margin-inline:auto}}
 @media(max-width:560px){.rcard{flex-direction:column;align-items:center;text-align:center}.buy.big{width:100%;padding:0 14px;font-size:15px}}
+/* real stone photos */
+.sto{display:block;flex:none;width:104px;aspect-ratio:430/480;height:auto;object-fit:cover;border-radius:12px;border:1px solid #D6B87966;box-shadow:0 8px 20px #0007}
+.sto.xl{width:100%;max-width:280px;border-radius:18px;border:1.5px solid #D6B879;box-shadow:0 18px 40px #000a,0 0 0 6px #D6B8791a}
+.pickc .lvis{height:auto;background:none;display:grid;place-items:center;transition:.2s}
+.pickc .lvis:hover{transform:translateY(-3px)}
+@media(min-width:901px){.pickc{grid-template-columns:300px 1fr}}
+.sto.mini{width:46px;border-radius:9px;box-shadow:none}
+.mrow{grid-template-columns:46px 190px 1fr}
+@media(max-width:900px){.sto.xl{max-width:240px}}
+@media(max-width:900px){.mrow{grid-template-columns:46px 1fr}}
+@media(max-width:560px){.rcard .sto{width:120px}}
 </style>
 </head>
 <body>
@@ -932,7 +943,7 @@ function reading(r){
  return {y,m,d,mul,mk,lp,nn,z,birth:BIRTH[m-1]};
 }
 const ord=n=>n+((n%10===1&&n!==11)?"st":(n%10===2&&n!==12)?"nd":(n%10===3&&n!==13)?"rd":"th");
-const orb=(k,cls="")=>{const s=STONES[k];return `<span class="orb ${cls}" style="--c1:${s.c[0]};--c2:${s.c[1]}" aria-hidden="true"></span>`};
+const orb=(k,cls="")=>`<img class="sto ${cls}" src="images/stone-${k}.jpg" alt="${esc(STONES[k].n)}${STONES[k].f?" "+esc(STONES[k].f.toLowerCase()):""}" decoding="async" width="430" height="480">`;
 const stoneUrl=k=>amazonUrl({cat:"crystals",query:STONES[k].q,asin:STONES[k].a});
 const buyBtn=k=>`<a class="buy" href="${stoneUrl(k)}" target="_blank" rel="sponsored noopener noreferrer" data-stone="${k}">Buy ${esc(STONES[k].n)} on Amazon \u2197</a>`;
 function fmtDate(R){return R.d+" "+MONTHS[R.m-1]+" "+R.y}
@@ -1008,14 +1019,14 @@ function renderReading(r){
  ].join("");
  let areas=AREAS.filter(a=>a.el);
  if(fa)areas=[fa,...areas.filter(a=>a!==fa)];
- const map=areas.map(a=>{const k=a.el[R.z.el];return `<div class="mrow${a===fa?" on":""}"><span class="mic" aria-hidden="true">${a.ic}</span><div><b>${a.t}</b><small>${esc(STONES[k].n)}</small></div><p>${esc(a.use)}</p></div>`}).join("");
+ const map=areas.map(a=>{const k=a.el[R.z.el];return `<div class="mrow${a===fa?" on":""}">${orb(k,"mini")}<div><b>${a.t}</b><small>${esc(STONES[k].n)}</small></div><p>${esc(a.use)}</p></div>`}).join("");
  const share=encodeURIComponent(`My Soulful crystal is ${P.n} \u2728 Find yours free at ${location.href.split("#")[0]}#lucky-stone`);
  const buyBig=`<a class="buy big" href="${stoneUrl(pick)}" target="_blank" rel="sponsored noopener noreferrer" data-stone="${pick}">Buy my ${esc(productOf(pick))} on Amazon \u2197</a>`;
  return `<div class="crumb"><a href="#home">Home</a> \u203a <a href="#lucky-stone">Find My Lucky Stone</a> \u203a Your reading</div>
  <section class="rhead"><p class="eyebrow">Your personal crystal reading</p><h1>Namaste, ${first}</h1>
   <p class="facts"><span>Born ${fmtDate(R)}</span><span>${R.z.name} \u00b7 ${ELEM[R.z.el]}</span><span>Mulank ${R.mul}</span><span>Life Path ${R.lp}</span>${R.nn?`<span>Name Number ${R.nn}</span>`:""}</p></section>
  <section class="lhero pickc">
-  <div class="lvis">${orb(pick,"xl")}</div>
+  <a class="lvis" href="${stoneUrl(pick)}" target="_blank" rel="sponsored noopener noreferrer" data-stone="${pick}">${orb(pick,"xl")}</a>
   <div><span class="lab">\u2727 The one stone to buy for you</span><h2>Your ${esc(productOf(pick))}</h2>
    <p>${why}</p>
    <ul class="ben">${BEN[pick].map(b=>`<li>${b}</li>`).join("")}</ul>
