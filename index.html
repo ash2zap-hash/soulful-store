@@ -457,6 +457,34 @@ footer p,footer a{color:#d6ccc1}
 .xhero h1{font-size:30px}.xhero h1 em{font-size:42px}
 .lcard .eyb{letter-spacing:.16em;font-size:11px}
 }
+/* fuller reading */
+.pickc h2{font-size:clamp(30px,3.6vw,44px)}
+.ben{list-style:none;padding:0;margin:4px 0 14px;display:grid;gap:6px}
+.ben li{padding-left:26px;position:relative;font-size:15px;color:#fff}
+.ben li::before{content:"\2713";position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:#D6B87933;color:#f1dcae;font-size:11px;display:grid;place-items:center}
+.buy.big{display:inline-flex;min-height:52px;padding:0 28px;font-size:16px;border-radius:999px;margin-top:6px}
+.pnote{font-size:13px!important;color:#e9dcef!important;margin:12px 0 0!important}
+.seemore{color:var(--gold2);font-weight:600;border-bottom:1px solid #D6B87966;padding-bottom:1px;white-space:nowrap}
+.seemore:hover{color:#fff}
+.ritual{list-style:none;counter-reset:r;padding:0;margin:0 auto;max-width:820px;display:grid;gap:10px}
+.ritual li{counter-increment:r;background:var(--card);border:1px solid #ffffff14;border-radius:14px;padding:14px 18px 14px 62px;position:relative;font-size:15px;color:#d9cfc4}
+.ritual li::before{content:counter(r);position:absolute;left:16px;top:12px;width:32px;height:32px;border-radius:50%;border:1.5px solid #D6B879;color:#f1dcae;display:grid;place-items:center;font:500 15px var(--serif)}
+.ritual b{color:var(--cream)}
+.aff{max-width:820px;margin:16px auto 0;text-align:center;background:radial-gradient(ellipse at 50% 0,#fffaf1,#f1e8db);color:#3d2546;border:1.5px solid #D6B879;border-radius:16px;padding:20px 24px;font:italic 500 clamp(19px,2vw,24px)/1.4 var(--serif)}
+.aff span{display:block;font:600 11px Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#7A3E85;margin-bottom:6px;font-style:normal}
+.rcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.rcard{background:var(--card);border:1px solid #ffffff14;border-radius:16px;padding:20px;display:flex;gap:18px;align-items:flex-start}
+.rcard h3{font:600 22px/1.2 var(--serif);color:var(--cream);margin:4px 0 6px}
+.rcard p{margin:0 0 10px;font-size:14px;color:#d9cfc4}.rcard em{color:var(--muted)}
+.rcard .orb{width:70px}
+.cmap{display:grid;gap:8px;max-width:980px;margin:0 auto}
+.mrow{display:grid;grid-template-columns:44px 190px 1fr;gap:14px;align-items:center;background:var(--card);border:1px solid #ffffff12;border-radius:12px;padding:12px 16px}
+.mrow.on{border-color:#D6B879;box-shadow:0 0 0 1px #D6B87955}
+.mic{width:40px;height:40px;border-radius:50%;border:1.5px solid #D6B87988;color:#f1dcae;display:grid;place-items:center;font-size:17px}
+.mrow b{display:block;color:var(--cream);font-size:14px}.mrow small{color:var(--gold2);font:500 17px var(--serif)}
+.mrow p{margin:0;font-size:13.5px;color:#cbbfb3}
+@media(max-width:900px){.rcards{grid-template-columns:1fr}.mrow{grid-template-columns:40px 1fr}.mrow p{grid-column:2}.pickc .ben{text-align:left;max-width:340px;margin-inline:auto}}
+@media(max-width:560px){.rcard{flex-direction:column;align-items:center;text-align:center}.buy.big{width:100%;padding:0 14px;font-size:15px}}
 </style>
 </head>
 <body>
@@ -653,72 +681,72 @@ const CATS=[
 /* pick: number = shows in Top Picks (1–6 also on the home page, in that order)
    isNew: shows in New Arrivals · tier: estimated commission band, for your planning only */
 const items=[
-{name:"7 Chakra Healing Crystal Bracelet",cat:"crystals",sub:"Bracelets",icon:"◇",tier:"high",pick:1,img:"images/p-bracelet.jpg",desc:"A rainbow bead bracelet inspired by the seven chakras.",query:"7 chakra bracelet natural stone"},
-{name:"Rose Quartz Bracelet",cat:"crystals",sub:"Bracelets",icon:"♡",tier:"high",pick:7,img:"images/p-rosequartz-bracelet.jpg",desc:"A soft pink bracelet, a gentle everyday reminder of self-love.",query:"rose quartz bracelet natural"},
-{name:"Pyrite Bracelet",cat:"crystals",sub:"Bracelets",icon:"✦",tier:"high",pick:8,img:"images/p-pyrite-bracelet.jpg",desc:"A golden stone many wear as a reminder of their abundance intentions.",query:"pyrite bracelet original"},
-{name:"Tiger's Eye Bracelet",cat:"crystals",sub:"Bracelets",icon:"◈",tier:"high",img:"images/p-tigereye-bracelet.jpg",desc:"A warm, banded stone traditionally associated with courage and focus.",query:"tiger eye bracelet natural stone"},
-{name:"7 Chakra Stones Set",cat:"crystals",sub:"Crystal Sets",icon:"✧",tier:"mid",img:"images/p-chakra-stones.jpg",desc:"A colourful set for learning chakra traditions and Reiki layouts.",query:"seven chakra stones set reiki"},
-{name:"Clear Quartz Tumbled Stones",cat:"crystals",sub:"Crystal Sets",icon:"◌",tier:"mid",img:"images/p-clearquartz.jpg",desc:"Polished pocket stones for grids, altars and carrying with you.",query:"clear quartz tumbled stones"},
-{name:"Rose Quartz Raw Crystal",cat:"crystals",sub:"Raw Crystals",icon:"⬙",tier:"mid",isNew:1,img:"images/p-rosequartz-raw.jpg",desc:"A natural rose quartz piece for your altar, desk or bedside.",query:"rose quartz raw crystal natural"},
-{name:"Amethyst Cluster",cat:"crystals",sub:"Raw Crystals",icon:"❖",tier:"mid",img:"images/p-amethyst.jpg",desc:"A natural cluster to bring colour and meaning to your space.",query:"amethyst cluster natural"},
-{name:"Amethyst Crystal Pendant",cat:"crystals",sub:"Jewellery",icon:"⬙",tier:"high",img:"images/p-amethyst-pendant.jpg",desc:"A calming purple stone to wear close to your heart.",query:"amethyst crystal pendant necklace"},
+{name:"7 Chakra Healing Crystal Bracelet",cat:"crystals",sub:"Bracelets",icon:"◇",tier:"high",pick:1,img:"images/p-bracelet.jpg",desc:"A rainbow bead bracelet inspired by the seven chakras.",query:"7 chakra bracelet natural stone",asin:"B0H3L1SX6D"},
+{name:"Rose Quartz Bracelet",cat:"crystals",sub:"Bracelets",icon:"♡",tier:"high",pick:7,img:"images/p-rosequartz-bracelet.jpg",desc:"A soft pink bracelet, a gentle everyday reminder of self-love.",query:"rose quartz bracelet natural",asin:"B09B73S7PT"},
+{name:"Pyrite Bracelet",cat:"crystals",sub:"Bracelets",icon:"✦",tier:"high",pick:8,img:"images/p-pyrite-bracelet.jpg",desc:"A golden stone many wear as a reminder of their abundance intentions.",query:"pyrite bracelet original",asin:"B07V4SS6F4"},
+{name:"Tiger's Eye Bracelet",cat:"crystals",sub:"Bracelets",icon:"◈",tier:"high",img:"images/p-tigereye-bracelet.jpg",desc:"A warm, banded stone traditionally associated with courage and focus.",query:"tiger eye bracelet natural stone",asin:"B07GFP5HMJ"},
+{name:"7 Chakra Stones Set",cat:"crystals",sub:"Crystal Sets",icon:"✧",tier:"mid",img:"images/p-chakra-stones.jpg",desc:"A colourful set for learning chakra traditions and Reiki layouts.",query:"seven chakra stones set reiki",asin:"B01DGOFNYE"},
+{name:"Clear Quartz Tumbled Stones",cat:"crystals",sub:"Crystal Sets",icon:"◌",tier:"mid",img:"images/p-clearquartz.jpg",desc:"Polished pocket stones for grids, altars and carrying with you.",query:"clear quartz tumbled stones",asin:"B08GCXVBQV"},
+{name:"Rose Quartz Raw Crystal",cat:"crystals",sub:"Raw Crystals",icon:"⬙",tier:"mid",isNew:1,img:"images/p-rosequartz-raw.jpg",desc:"A natural rose quartz piece for your altar, desk or bedside.",query:"rose quartz raw crystal natural",asin:"B09PDY6RZV"},
+{name:"Amethyst Cluster",cat:"crystals",sub:"Raw Crystals",icon:"❖",tier:"mid",img:"images/p-amethyst.jpg",desc:"A natural cluster to bring colour and meaning to your space.",query:"amethyst cluster natural",asin:"B07YZT626P"},
+{name:"Amethyst Crystal Pendant",cat:"crystals",sub:"Jewellery",icon:"⬙",tier:"high",img:"images/p-amethyst-pendant.jpg",desc:"A calming purple stone to wear close to your heart.",query:"amethyst crystal pendant necklace",asin:"B078WNN3NH"},
 
-{name:"Crystal Pendulum",cat:"reiki",sub:"Pendulums",icon:"♢",tier:"mid",img:"images/p-pendulum.jpg",desc:"A classic tool used by many practitioners for reflection and dowsing.",query:"crystal pendulum dowsing reiki"},
-{name:"Reiki Crystal Grid Kit",cat:"reiki",sub:"Grids & Kits",icon:"✡",tier:"mid",img:"images/p-reiki-grid.jpg",desc:"A grid cloth and stone kit for setting intentions in your practice.",query:"reiki crystal grid kit"},
-{name:"Selenite Charging Plate",cat:"reiki",sub:"Grids & Kits",icon:"◐",tier:"mid",isNew:1,img:"images/p-selenite.jpg",desc:"A smooth selenite slab to rest your crystals and jewellery on.",query:"selenite charging plate"},
-{name:"White Sage Smudge Sticks",cat:"reiki",sub:"Space Clearing",icon:"☘",tier:"mid",img:"images/p-sage.jpg",desc:"Bundled sage used in space-clearing rituals around the world.",query:"white sage smudge sticks"},
-{name:"Palo Santo Sticks",cat:"reiki",sub:"Space Clearing",icon:"⌇",tier:"mid",img:"images/p-palosanto.jpg",desc:"Fragrant wood sticks for a grounding ritual before practice.",query:"palo santo sticks"},
-{name:"Sound Healing Tuning Forks",cat:"reiki",sub:"Sound Healing",icon:"♫",tier:"mid",isNew:1,img:"images/p-tuningforks.jpg",desc:"A tuning fork set for exploring sound in your energy sessions.",query:"tuning fork set sound healing chakra"},
+{name:"Crystal Pendulum",cat:"reiki",sub:"Pendulums",icon:"♢",tier:"mid",img:"images/p-pendulum.jpg",desc:"A classic tool used by many practitioners for reflection and dowsing.",query:"crystal pendulum dowsing reiki",asin:"B01MQO9CM5"},
+{name:"Reiki Crystal Grid Kit",cat:"reiki",sub:"Grids & Kits",icon:"✡",tier:"mid",img:"images/p-reiki-grid.jpg",desc:"A grid cloth and stone kit for setting intentions in your practice.",query:"reiki crystal grid kit",asin:"B076D9HG2P"},
+{name:"Selenite Charging Plate",cat:"reiki",sub:"Grids & Kits",icon:"◐",tier:"mid",isNew:1,img:"images/p-selenite.jpg",desc:"A smooth selenite slab to rest your crystals and jewellery on.",query:"selenite charging plate",asin:"B0BRJFWPDT"},
+{name:"White Sage Smudge Sticks",cat:"reiki",sub:"Space Clearing",icon:"☘",tier:"mid",img:"images/p-sage.jpg",desc:"Bundled sage used in space-clearing rituals around the world.",query:"white sage smudge sticks",asin:"B0CYPK7NCC"},
+{name:"Palo Santo Sticks",cat:"reiki",sub:"Space Clearing",icon:"⌇",tier:"mid",img:"images/p-palosanto.jpg",desc:"Fragrant wood sticks for a grounding ritual before practice.",query:"palo santo sticks",asin:"B07KYGJ4ZY"},
+{name:"Sound Healing Tuning Forks",cat:"reiki",sub:"Sound Healing",icon:"♫",tier:"mid",isNew:1,img:"images/p-tuningforks.jpg",desc:"A tuning fork set for exploring sound in your energy sessions.",query:"tuning fork set sound healing chakra",asin:"B08JQCMV3Y"},
 
-{name:"Angel Answers Oracle Cards",cat:"oracle-cards",sub:"Angel Cards",icon:"✧",tier:"mid",pick:3,img:"images/p-oracle.jpg",desc:"A gentle yes/no style deck for everyday guidance and reflection.",query:"Angel Answers oracle cards"},
-{name:"Angel Oracle Card Deck",cat:"oracle-cards",sub:"Angel Cards",icon:"✧",tier:"mid",img:"images/p-angel-deck.jpg",desc:"A reflection deck for journaling and contemplation.",query:"angel oracle cards deck"},
-{name:"Oracle Deck with Guidebook",cat:"oracle-cards",sub:"Oracle Decks",icon:"☽",tier:"mid",img:"images/p-oracle-guide.jpg",desc:"A beautifully illustrated deck with a guidebook for beginners.",query:"oracle cards deck with guidebook"},
-{name:"Affirmation Card Deck",cat:"oracle-cards",sub:"Affirmation Cards",icon:"☼",tier:"mid",img:"images/p-affirmation-cards.jpg",desc:"Daily prompts to support intentional thinking.",query:"affirmation cards deck"},
-{name:"Self-Love Affirmation Cards",cat:"oracle-cards",sub:"Affirmation Cards",icon:"♡",tier:"mid",isNew:1,img:"images/p-selflove-cards.jpg",desc:"Kind words to return to, morning and night.",query:"self love affirmation cards"},
+{name:"Angel Answers Oracle Cards",cat:"oracle-cards",sub:"Angel Cards",icon:"✧",tier:"mid",pick:3,img:"images/p-oracle.jpg",desc:"A gentle yes/no style deck for everyday guidance and reflection.",query:"Angel Answers oracle cards",asin:"1401959245"},
+{name:"Angel Oracle Card Deck",cat:"oracle-cards",sub:"Angel Cards",icon:"✧",tier:"mid",img:"images/p-angel-deck.jpg",desc:"A reflection deck for journaling and contemplation.",query:"angel oracle cards deck",asin:"1401973639"},
+{name:"Oracle Deck with Guidebook",cat:"oracle-cards",sub:"Oracle Decks",icon:"☽",tier:"mid",img:"images/p-oracle-guide.jpg",desc:"A beautifully illustrated deck with a guidebook for beginners.",query:"oracle cards deck with guidebook",asin:"1401972942"},
+{name:"Affirmation Card Deck",cat:"oracle-cards",sub:"Affirmation Cards",icon:"☼",tier:"mid",img:"images/p-affirmation-cards.jpg",desc:"Daily prompts to support intentional thinking.",query:"affirmation cards deck",asin:"1401964311"},
+{name:"Self-Love Affirmation Cards",cat:"oracle-cards",sub:"Affirmation Cards",icon:"♡",tier:"mid",isNew:1,img:"images/p-selflove-cards.jpg",desc:"Kind words to return to, morning and night.",query:"self love affirmation cards",asin:"1401974449"},
 
-{name:"The Gratitude Journal",cat:"journals",sub:"Gratitude",icon:"▤",tier:"mid",pick:4,img:"images/p-journal.jpg",desc:"Make room for reflection and everyday appreciation.",query:"gratitude journal daily"},
-{name:"Manifestation Journal",cat:"journals",sub:"Manifestation",icon:"✺",tier:"mid",pick:9,img:"images/p-manifest-journal.jpg",desc:"Guided pages for scripting, intention-setting and 369-style practice.",query:"manifestation journal guided"},
-{name:"Vision Board Kit",cat:"journals",sub:"Manifestation",icon:"▦",tier:"mid",isNew:1,img:"images/p-visionboard.jpg",desc:"Everything you need to make your goals visible this year.",query:"vision board kit"},
-{name:"Self-Love Journal",cat:"journals",sub:"Self-Love",icon:"♥",tier:"mid",img:"images/p-selflove-journal.jpg",desc:"Guided prompts for self-reflection and kindness.",query:"self love journal guided prompts"},
-{name:"Undated Daily Planner",cat:"journals",sub:"Planners",icon:"▣",tier:"mid",img:"images/p-planner.jpg",desc:"Plan aligned days with space for goals, habits and gratitude.",query:"undated daily planner"},
+{name:"The Gratitude Journal",cat:"journals",sub:"Gratitude",icon:"▤",tier:"mid",pick:4,img:"images/p-journal.jpg",desc:"Make room for reflection and everyday appreciation.",query:"gratitude journal daily",asin:"B0B4BC97JT"},
+{name:"Manifestation Journal",cat:"journals",sub:"Manifestation",icon:"✺",tier:"mid",pick:9,img:"images/p-manifest-journal.jpg",desc:"Guided pages for scripting, intention-setting and 369-style practice.",query:"manifestation journal guided",asin:"0593435559"},
+{name:"Vision Board Kit",cat:"journals",sub:"Manifestation",icon:"▦",tier:"mid",isNew:1,img:"images/p-visionboard.jpg",desc:"Everything you need to make your goals visible this year.",query:"vision board kit",asin:"B095STP4CZ"},
+{name:"Self-Love Journal",cat:"journals",sub:"Self-Love",icon:"♥",tier:"mid",img:"images/p-selflove-journal.jpg",desc:"Guided prompts for self-reflection and kindness.",query:"self love journal guided prompts",asin:"1950968790"},
+{name:"Undated Daily Planner",cat:"journals",sub:"Planners",icon:"▣",tier:"mid",img:"images/p-planner.jpg",desc:"Plan aligned days with space for goals, habits and gratitude.",query:"undated daily planner",asin:"B0DHSL1X65"},
 
-{name:"Aromatherapy Essential Oil Diffuser",cat:"aromatherapy",sub:"Diffusers",icon:"♨",tier:"mid",pick:5,img:"images/p-diffuser.jpg",desc:"A simple way to shape a calming atmosphere.",query:"aromatherapy essential oil diffuser"},
-{name:"Essential Oils Gift Set",cat:"aromatherapy",sub:"Essential Oils",icon:"♧",tier:"high",pick:10,img:"images/p-oils-set.jpg",desc:"Lavender, eucalyptus and more for your diffuser and rituals.",query:"essential oils set aromatherapy pure"},
-{name:"Soy Scented Candle Set",cat:"aromatherapy",sub:"Candles & Incense",icon:"⌂",tier:"mid",img:"images/p-candles.jpg",desc:"Slow-burning candles to soften any room.",query:"soy scented candles gift set"},
-{name:"Natural Dhoop & Incense",cat:"aromatherapy",sub:"Candles & Incense",icon:"〰",tier:"mid",img:"images/p-dhoop.jpg",desc:"Charcoal-free fragrance to mark the start of practice.",query:"natural dhoop sticks charcoal free"},
+{name:"Aromatherapy Essential Oil Diffuser",cat:"aromatherapy",sub:"Diffusers",icon:"♨",tier:"mid",pick:5,img:"images/p-diffuser.jpg",desc:"A simple way to shape a calming atmosphere.",query:"aromatherapy essential oil diffuser",asin:"B092SDWTDX"},
+{name:"Essential Oils Gift Set",cat:"aromatherapy",sub:"Essential Oils",icon:"♧",tier:"high",pick:10,img:"images/p-oils-set.jpg",desc:"Lavender, eucalyptus and more for your diffuser and rituals.",query:"essential oils set aromatherapy pure",asin:"B06XVHBYPH"},
+{name:"Soy Scented Candle Set",cat:"aromatherapy",sub:"Candles & Incense",icon:"⌂",tier:"mid",img:"images/p-candles.jpg",desc:"Slow-burning candles to soften any room.",query:"soy scented candles gift set",asin:"B0BNH5ZK2K"},
+{name:"Natural Dhoop & Incense",cat:"aromatherapy",sub:"Candles & Incense",icon:"〰",tier:"mid",img:"images/p-dhoop.jpg",desc:"Charcoal-free fragrance to mark the start of practice.",query:"natural dhoop sticks charcoal free",asin:"B09B28FL1W"},
 
-{name:"Tibetan Singing Bowl with Striker",cat:"meditation",sub:"Singing Bowls",icon:"◎",tier:"mid",pick:2,img:"images/p-bowl.jpg",desc:"A hand-hammered bowl for mindful sound pauses.",query:"tibetan singing bowl 4 inch with striker"},
-{name:"Buckwheat Meditation Cushion",cat:"meditation",sub:"Cushions & Seats",icon:"◉",tier:"mid",pick:11,img:"images/p-cushion.jpg",desc:"A supportive zafu seat for a comfortable daily practice.",query:"zafu meditation cushion buckwheat"},
-{name:"Wooden Meditation Bench",cat:"meditation",sub:"Cushions & Seats",icon:"⌓",tier:"mid",img:"images/p-bench.jpg",desc:"A kneeling bench that takes pressure off knees during longer sits.",query:"wooden meditation bench folding"},
-{name:"Rudraksha Japa Mala",cat:"meditation",sub:"Malas",icon:"❂",tier:"mid",img:"images/p-rudraksha.jpg",desc:"A traditional 108-bead mala for mantra practice.",query:"rudraksha japa mala 108 beads"},
-{name:"Yoga & Meditation Mat",cat:"meditation",sub:"Mats",icon:"▱",tier:"mid",img:"images/p-yogamat.jpg",desc:"A non-slip mat for movement and stillness.",query:"yoga mat 6mm anti slip"},
-{name:"High-Waist Yoga Pants",cat:"meditation",sub:"Mindful Wear",icon:"⌘",tier:"high",pick:12,img:"images/p-yogapants.jpg",desc:"Soft, stretchy pants for yoga, meditation and slow mornings.",query:"women high waist yoga pants"},
-{name:"Relaxed Yoga Top",cat:"meditation",sub:"Mindful Wear",icon:"☯",tier:"high",img:"images/p-yogatop.jpg",desc:"An easy, breathable top for practice days.",query:"women yoga top relaxed fit"},
-{name:"Cotton Meditation Shawl",cat:"meditation",sub:"Mindful Wear",icon:"⌬",tier:"high",img:"images/p-shawl.jpg",desc:"A light wrap to stay warm and settled during practice.",query:"meditation shawl cotton"},
-{name:"White Cotton Kurta Set",cat:"meditation",sub:"Mindful Wear",icon:"⚘",tier:"high",isNew:1,img:"images/p-kurta.jpg",desc:"Breathable cotton for ceremonies, workshops and everyday calm.",query:"women white cotton kurta set"},
+{name:"Tibetan Singing Bowl with Striker",cat:"meditation",sub:"Singing Bowls",icon:"◎",tier:"mid",pick:2,img:"images/p-bowl.jpg",desc:"A hand-hammered bowl for mindful sound pauses.",query:"tibetan singing bowl 4 inch with striker",asin:"B07BBNLDZK"},
+{name:"Buckwheat Meditation Cushion",cat:"meditation",sub:"Cushions & Seats",icon:"◉",tier:"mid",pick:11,img:"images/p-cushion.jpg",desc:"A supportive zafu seat for a comfortable daily practice.",query:"zafu meditation cushion buckwheat",asin:"B083P4P9KH"},
+{name:"Wooden Meditation Bench",cat:"meditation",sub:"Cushions & Seats",icon:"⌓",tier:"mid",img:"images/p-bench.jpg",desc:"A kneeling bench that takes pressure off knees during longer sits.",query:"wooden meditation bench folding",asin:"B088STVSFZ"},
+{name:"Rudraksha Japa Mala",cat:"meditation",sub:"Malas",icon:"❂",tier:"mid",img:"images/p-rudraksha.jpg",desc:"A traditional 108-bead mala for mantra practice.",query:"rudraksha japa mala 108 beads",asin:"B0GTMWRNPT"},
+{name:"Yoga & Meditation Mat",cat:"meditation",sub:"Mats",icon:"▱",tier:"mid",img:"images/p-yogamat.jpg",desc:"A non-slip mat for movement and stillness.",query:"yoga mat 6mm anti slip",asin:"B0DSV3SCR7"},
+{name:"High-Waist Yoga Pants",cat:"meditation",sub:"Mindful Wear",icon:"⌘",tier:"high",pick:12,img:"images/p-yogapants.jpg",desc:"Soft, stretchy pants for yoga, meditation and slow mornings.",query:"women high waist yoga pants",asin:"B09JWZGMBV"},
+{name:"Relaxed Yoga Top",cat:"meditation",sub:"Mindful Wear",icon:"☯",tier:"high",img:"images/p-yogatop.jpg",desc:"An easy, breathable top for practice days.",query:"women yoga top relaxed fit",asin:"B0D9TP3FYL"},
+{name:"Cotton Meditation Shawl",cat:"meditation",sub:"Mindful Wear",icon:"⌬",tier:"high",img:"images/p-shawl.jpg",desc:"A light wrap to stay warm and settled during practice.",query:"meditation shawl cotton",asin:"B077LWR29P"},
+{name:"White Cotton Kurta Set",cat:"meditation",sub:"Mindful Wear",icon:"⚘",tier:"high",isNew:1,img:"images/p-kurta.jpg",desc:"Breathable cotton for ceremonies, workshops and everyday calm.",query:"women white cotton kurta set",asin:"B0FGXSSKX1"},
 
-{name:"Rose Quartz Gua Sha & Roller",cat:"self-care",sub:"Face Rituals",icon:"❦",tier:"high",isNew:1,img:"images/p-guasha.jpg",desc:"A slow, soothing facial ritual for your evening routine.",query:"rose quartz gua sha face roller set"},
-{name:"Kumkumadi Face Oil",cat:"self-care",sub:"Face Rituals",icon:"✿",tier:"high",isNew:1,img:"images/p-kumkumadi.jpg",desc:"A traditional Ayurvedic facial oil for your self-care ritual.",query:"kumkumadi tailam face oil"},
-{name:"Herbal Ubtan Face Pack",cat:"self-care",sub:"Face Rituals",icon:"✾",tier:"high",img:"images/p-ubtan.jpg",desc:"A traditional herbal face pack for a weekend ritual.",query:"ubtan face pack herbal"},
-{name:"Lavender Bath Salts",cat:"self-care",sub:"Body & Bath",icon:"❀",tier:"high",img:"images/p-bathsalts.jpg",desc:"Turn an ordinary bath into an intentional pause.",query:"lavender bath salts"},
-{name:"Ayurvedic Massage Oil",cat:"self-care",sub:"Body & Bath",icon:"❧",tier:"high",img:"images/p-massageoil.jpg",desc:"A warm abhyanga-style oil for a nurturing self-massage.",query:"ayurvedic body massage oil abhyanga"},
-{name:"Lavender Eye Pillow",cat:"self-care",sub:"Body & Bath",icon:"☾",tier:"mid",img:"images/p-eyepillow.jpg",desc:"A soft, lightly weighted pillow for rest and wind-down.",query:"lavender eye pillow weighted"},
+{name:"Rose Quartz Gua Sha & Roller",cat:"self-care",sub:"Face Rituals",icon:"❦",tier:"high",isNew:1,img:"images/p-guasha.jpg",desc:"A slow, soothing facial ritual for your evening routine.",query:"rose quartz gua sha face roller set",asin:"B0BCFSQTGZ"},
+{name:"Kumkumadi Face Oil",cat:"self-care",sub:"Face Rituals",icon:"✿",tier:"high",isNew:1,img:"images/p-kumkumadi.jpg",desc:"A traditional Ayurvedic facial oil for your self-care ritual.",query:"kumkumadi tailam face oil",asin:"B0B8CY182V"},
+{name:"Herbal Ubtan Face Pack",cat:"self-care",sub:"Face Rituals",icon:"✾",tier:"high",img:"images/p-ubtan.jpg",desc:"A traditional herbal face pack for a weekend ritual.",query:"ubtan face pack herbal",asin:"B0CG6QFXZ8"},
+{name:"Lavender Bath Salts",cat:"self-care",sub:"Body & Bath",icon:"❀",tier:"high",img:"images/p-bathsalts.jpg",desc:"Turn an ordinary bath into an intentional pause.",query:"lavender bath salts",asin:"B078NL3JPL"},
+{name:"Ayurvedic Massage Oil",cat:"self-care",sub:"Body & Bath",icon:"❧",tier:"high",img:"images/p-massageoil.jpg",desc:"A warm abhyanga-style oil for a nurturing self-massage.",query:"ayurvedic body massage oil abhyanga",asin:"B092VZBPG7"},
+{name:"Lavender Eye Pillow",cat:"self-care",sub:"Body & Bath",icon:"☾",tier:"mid",img:"images/p-eyepillow.jpg",desc:"A soft, lightly weighted pillow for rest and wind-down.",query:"lavender eye pillow weighted",asin:"B07GY1TVBF"},
 
-{name:"Himalayan Salt Lamp",cat:"sacred-space",sub:"Lamps & Diyas",icon:"◭",tier:"mid",img:"images/p-saltlamp.jpg",desc:"A warm amber glow for your meditation corner.",query:"himalayan pink salt lamp"},
-{name:"Brass Diya",cat:"sacred-space",sub:"Lamps & Diyas",icon:"◒",tier:"mid",img:"images/p-diya.jpg",desc:"A classic oil lamp for evening prayer and intention-setting.",query:"brass diya for pooja"},
-{name:"Buddha Statue",cat:"sacred-space",sub:"Altar & Décor",icon:"☸",tier:"mid",img:"images/p-buddha.jpg",desc:"A peaceful focal point for your altar or meditation space.",query:"buddha statue for home decor meditation"},
-{name:"Brass Pooja Thali Set",cat:"sacred-space",sub:"Altar & Décor",icon:"✺",tier:"mid",isNew:1,img:"images/p-thali.jpg",desc:"A complete thali set for daily prayer and rituals.",query:"brass pooja thali set"},
-{name:"Copper Water Bottle",cat:"sacred-space",sub:"Daily Rituals",icon:"⚱",tier:"mid",img:"images/p-copperbottle.jpg",desc:"A traditional copper bottle for your morning water ritual.",query:"pure copper water bottle"},
+{name:"Himalayan Salt Lamp",cat:"sacred-space",sub:"Lamps & Diyas",icon:"◭",tier:"mid",img:"images/p-saltlamp.jpg",desc:"A warm amber glow for your meditation corner.",query:"himalayan pink salt lamp",asin:"B0B8T1MFCV"},
+{name:"Brass Diya",cat:"sacred-space",sub:"Lamps & Diyas",icon:"◒",tier:"mid",img:"images/p-diya.jpg",desc:"A classic oil lamp for evening prayer and intention-setting.",query:"brass diya for pooja",asin:"B08KDP17QW"},
+{name:"Buddha Statue",cat:"sacred-space",sub:"Altar & Décor",icon:"☸",tier:"mid",img:"images/p-buddha.jpg",desc:"A peaceful focal point for your altar or meditation space.",query:"buddha statue for home decor meditation",asin:"B07LF3PQYF"},
+{name:"Brass Pooja Thali Set",cat:"sacred-space",sub:"Altar & Décor",icon:"✺",tier:"mid",isNew:1,img:"images/p-thali.jpg",desc:"A complete thali set for daily prayer and rituals.",query:"brass pooja thali set",asin:"B088DSW5T8"},
+{name:"Copper Water Bottle",cat:"sacred-space",sub:"Daily Rituals",icon:"⚱",tier:"mid",img:"images/p-copperbottle.jpg",desc:"A traditional copper bottle for your morning water ritual.",query:"pure copper water bottle",asin:"B0DQ1GTMDD"},
 
-{name:"The 5 AM Club (Robin Sharma)",cat:"books",sub:"Self-Growth",icon:"▤",tier:"mid",pick:6,img:"images/p-book-5am.jpg",desc:"Robin Sharma's guide to owning your morning.",query:"The 5 AM Club Robin Sharma book"},
-{name:"You Can Heal Your Life (Louise Hay)",cat:"books",sub:"Healing",icon:"▤",tier:"mid",pick:13,img:"images/p-book-heal.jpg",desc:"Louise Hay's classic on affirmations and self-love.",query:"You Can Heal Your Life Louise Hay book"},
-{name:"The Power of Now",cat:"books",sub:"Spirituality",icon:"▤",tier:"mid",img:"images/p-book-now.jpg",desc:"Eckhart Tolle's widely read introduction to presence.",query:"The Power of Now Eckhart Tolle book"},
-{name:"The Secret",cat:"books",sub:"Spirituality",icon:"▤",tier:"mid",img:"images/p-book-secret.jpg",desc:"Rhonda Byrne's bestseller on the law of attraction.",query:"The Secret Rhonda Byrne book"},
-{name:"The Untethered Soul",cat:"books",sub:"Spirituality",icon:"▤",tier:"mid",img:"images/p-book-soul.jpg",desc:"Michael Singer on inner freedom and letting go.",query:"The Untethered Soul Michael Singer book"},
-{name:"Atomic Habits",cat:"books",sub:"Self-Growth",icon:"▤",tier:"mid",img:"images/p-book-habits.jpg",desc:"James Clear's practical guide to lasting habits.",query:"Atomic Habits James Clear book"},
-{name:"Ikigai",cat:"books",sub:"Self-Growth",icon:"▤",tier:"mid",img:"images/p-book-ikigai.jpg",desc:"The Japanese idea of a purposeful, joyful life.",query:"Ikigai Hector Garcia book"},
-{name:"Think Like a Monk",cat:"books",sub:"Self-Growth",icon:"▤",tier:"mid",img:"images/p-book-monk.jpg",desc:"Jay Shetty's guide to peace and purpose every day.",query:"Think Like a Monk Jay Shetty book"},
-{name:"Reiki for Beginners",cat:"books",sub:"Healing",icon:"▤",tier:"mid",isNew:1,img:"images/p-book-reiki.jpg",desc:"A friendly companion to deepen your Reiki learning.",query:"Reiki for beginners book"}
+{name:"The 5 AM Club (Robin Sharma)",cat:"books",sub:"Self-Growth",icon:"▤",tier:"mid",pick:6,img:"images/p-book-5am.jpg",desc:"Robin Sharma's guide to owning your morning.",query:"The 5 AM Club Robin Sharma book",asin:"9387944891"},
+{name:"You Can Heal Your Life (Louise Hay)",cat:"books",sub:"Healing",icon:"▤",tier:"mid",pick:13,img:"images/p-book-heal.jpg",desc:"Louise Hay's classic on affirmations and self-love.",query:"You Can Heal Your Life Louise Hay book",asin:"0937611018"},
+{name:"The Power of Now",cat:"books",sub:"Spirituality",icon:"▤",tier:"mid",img:"images/p-book-now.jpg",desc:"Eckhart Tolle's widely read introduction to presence.",query:"The Power of Now Eckhart Tolle book",asin:"1577314808"},
+{name:"The Secret",cat:"books",sub:"Spirituality",icon:"▤",tier:"mid",img:"images/p-book-secret.jpg",desc:"Rhonda Byrne's bestseller on the law of attraction.",query:"The Secret Rhonda Byrne book",asin:"B0GW5V95P6"},
+{name:"The Untethered Soul",cat:"books",sub:"Spirituality",icon:"▤",tier:"mid",img:"images/p-book-soul.jpg",desc:"Michael Singer on inner freedom and letting go.",query:"The Untethered Soul Michael Singer book",asin:"1626250766"},
+{name:"Atomic Habits",cat:"books",sub:"Self-Growth",icon:"▤",tier:"mid",img:"images/p-book-habits.jpg",desc:"James Clear's practical guide to lasting habits.",query:"Atomic Habits James Clear book",asin:"1847941834"},
+{name:"Ikigai",cat:"books",sub:"Self-Growth",icon:"▤",tier:"mid",img:"images/p-book-ikigai.jpg",desc:"The Japanese idea of a purposeful, joyful life.",query:"Ikigai Hector Garcia book",asin:"B0DLVDVKR9"},
+{name:"Think Like a Monk",cat:"books",sub:"Self-Growth",icon:"▤",tier:"mid",img:"images/p-book-monk.jpg",desc:"Jay Shetty's guide to peace and purpose every day.",query:"Think Like a Monk Jay Shetty book",asin:"0008386595"},
+{name:"Reiki for Beginners",cat:"books",sub:"Healing",icon:"▤",tier:"mid",isNew:1,img:"images/p-book-reiki.jpg",desc:"A friendly companion to deepen your Reiki learning.",query:"Reiki for beginners book",asin:"9388241495"}
 ];
 
 const PLACEHOLDER="YOUR_AMAZON_ASSOCIATES_TAG";
@@ -752,14 +780,14 @@ $("year").textContent=new Date().getFullYear();
 
 /* curated favourites on the home page: [name, benefits, photo, Amazon search] */
 const FAVS=[
- ["Amethyst Cluster","Calm • Clarity • Intuition","images/fav-amethyst.jpg","natural amethyst cluster crystal"],
- ["Rose Quartz Heart","Love • Emotional Healing","images/fav-rosequartz.jpg","rose quartz heart crystal"],
- ["Citrine Cluster","Abundance • Success","images/fav-citrine.jpg","citrine crystal cluster"],
- ["Chakra Healing Bracelet","Balance • Alignment","images/fav-chakra.jpg","7 chakra healing crystal bracelet"],
- ["Tree of Life Pendant","Growth • Protection","images/fav-tree.jpg","tree of life pendant necklace"],
- ["Aroma Diffuser","Relax • Cleanse • Uplift","images/fav-diffuser.jpg","aroma diffuser moon lamp essential oil"]
+ ["Amethyst Cluster","Calm • Clarity • Intuition","images/fav-amethyst.jpg","natural amethyst cluster crystal","B07YZT626P"],
+ ["Rose Quartz Heart","Love • Emotional Healing","images/fav-rosequartz.jpg","rose quartz heart crystal","B0C9JPQ1KD"],
+ ["Citrine Cluster","Abundance • Success","images/fav-citrine.jpg","citrine crystal cluster","B07DHZ9JMP"],
+ ["Chakra Healing Bracelet","Balance • Alignment","images/fav-chakra.jpg","7 chakra healing crystal bracelet","B08TWZRGWG"],
+ ["Tree of Life Pendant","Growth • Protection","images/fav-tree.jpg","tree of life pendant necklace","B01ELV6MFU"],
+ ["Aroma Diffuser","Relax • Cleanse • Uplift","images/fav-diffuser.jpg","aroma diffuser moon lamp essential oil","B00V9JP8EE"]
 ];
-$("favs").innerHTML=FAVS.map(([n,b,img,q])=>`<a class="fav" href="${amazonUrl({cat:"crystals",query:q})}" target="_blank" rel="sponsored noopener noreferrer" data-favn="${esc(n)}"><img src="${img}" alt="${esc(n)}" loading="lazy"><div><b>${esc(n)}</b><small>(${esc(b)})</small></div></a>`).join("");
+$("favs").innerHTML=FAVS.map(([n,b,img,q,asin])=>`<a class="fav" href="${amazonUrl({cat:"crystals",query:q,asin})}" target="_blank" rel="sponsored noopener noreferrer" data-favn="${esc(n)}"><img src="${img}" alt="${esc(n)}" loading="lazy"><div><b>${esc(n)}</b><small>(${esc(b)})</small></div></a>`).join("");
 function renderHome(){}
 
 const PAGES={
@@ -822,31 +850,31 @@ function go(){
    Life Path (full birth date) and Name number (letters), Western zodiac element
    (chooses the crystal for each area of life). */
 const STONES={
- garnet:{n:"Garnet",c:["#7d1426","#c8394c"],m:"Grounding, protection and steady commitment.",q:"natural garnet crystal bracelet"},
- amethyst:{n:"Amethyst",c:["#5e3296","#b48be0"],m:"Calm, intuition and peaceful sleep.",q:"natural amethyst crystal"},
- aquamarine:{n:"Aquamarine",c:["#3f9fb8","#c4ecf3"],m:"Courage, calm and clear communication.",q:"natural aquamarine crystal bracelet"},
- clearquartz:{n:"Clear Quartz",c:["#9fb0bf","#ffffff"],m:"The \u201cmaster healer\u201d that brings clarity and amplifies every intention.",q:"natural clear quartz crystal"},
- aventurine:{n:"Green Aventurine",c:["#22804f","#8fd3a8"],m:"Known as the \u201cstone of opportunity\u201d for luck, growth and fresh chances.",q:"natural green aventurine bracelet"},
- moonstone:{n:"Moonstone",c:["#9aa6c2","#f6f3ff"],m:"Emotional balance, intuition and new beginnings.",q:"natural rainbow moonstone bracelet"},
- carnelian:{n:"Carnelian",c:["#b23d14","#f39a5b"],m:"Courage, motivation and creative fire.",q:"natural carnelian crystal bracelet"},
- peridot:{n:"Peridot",c:["#6f961a","#d6ee72"],m:"Positivity, letting go of the past and opening to abundance.",q:"natural peridot crystal bracelet"},
- lapis:{n:"Lapis Lazuli",c:["#183383","#5577dd"],m:"Wisdom, truth and confident self-expression.",q:"natural lapis lazuli bracelet"},
- tourmaline:{n:"Tourmaline",c:["#b8467b","#6fb07c"],m:"Creativity, compassion and gentle protection.",q:"natural multi tourmaline bracelet"},
- citrine:{n:"Citrine",c:["#cf7f08","#f9d76f"],m:"The \u201cmerchant\u2019s stone\u201d of joy, success and abundance.",q:"natural citrine crystal"},
- turquoise:{n:"Turquoise",c:["#16918f","#7fdccf"],m:"Protection, healing and good fortune on your journey.",q:"natural turquoise bracelet"},
- sunstone:{n:"Sunstone",c:["#c4541f","#f7b46b"],m:"Confidence, leadership and the warmth of the Sun.",q:"natural sunstone crystal bracelet"},
- blacktourmaline:{n:"Black Tourmaline",c:["#141418","#5d5d68"],m:"Strong protection and grounding against negative energy.",q:"natural black tourmaline crystal"},
- rosequartz:{n:"Rose Quartz",c:["#dc7a9a","#fcd6e2"],m:"Unconditional love, self-love and gentle heart healing.",q:"natural rose quartz crystal"},
- tigereye:{n:"Tiger\u2019s Eye",c:["#7a4810","#d9a640"],m:"Focus, willpower and confident decisions.",q:"natural tiger eye bracelet"},
- pyrite:{n:"Pyrite",c:["#7c6a38","#eedb92"],m:"\u201cFool\u2019s gold\u201d, kept to attract wealth and prosperity.",q:"natural pyrite crystal"},
- hematite:{n:"Hematite",c:["#2f3237","#a3a9b1"],m:"Grounding, stability and steady focus.",q:"natural hematite bracelet"},
- labradorite:{n:"Labradorite",c:["#24455f","#86c0d0"],m:"Intuition, inner magic and transformation.",q:"natural labradorite crystal"},
- selenite:{n:"Selenite",c:["#c9c9c0","#ffffff"],m:"Pure, high-vibration light that cleanses your energy.",q:"natural selenite crystal"},
- jade:{n:"Green Jade",c:["#24704a","#82caa0"],m:"An ancient symbol of prosperity, harmony and long life.",q:"natural green jade bracelet"},
- smoky:{n:"Smoky Quartz",c:["#4f3d2f","#ae977f"],m:"Releases stress and grounds a busy mind.",q:"natural smoky quartz crystal"},
- fluorite:{n:"Fluorite",c:["#54489f","#86d4bb"],m:"Focus, order and mental clarity.",q:"natural fluorite crystal"},
- mossagate:{n:"Moss Agate",c:["#38623a","#b0cd9f"],m:"Gentle renewal, patience and a connection to nature.",q:"natural moss agate crystal"},
- rhodonite:{n:"Rhodonite",c:["#a73a57","#ec9eac"],m:"Forgiveness, emotional healing and kind love.",q:"natural rhodonite bracelet"}
+ garnet:{n:"Garnet",c:["#7d1426","#c8394c"],m:"Grounding, protection and steady commitment.",q:"natural garnet crystal bracelet",a:"B07DMYW1FG",f:"Bracelet"},
+ amethyst:{n:"Amethyst",c:["#5e3296","#b48be0"],m:"Calm, intuition and peaceful sleep.",q:"natural amethyst crystal",a:"B0C7WBN2KS",f:"Raw Crystal"},
+ aquamarine:{n:"Aquamarine",c:["#3f9fb8","#c4ecf3"],m:"Courage, calm and clear communication.",q:"natural aquamarine crystal bracelet",a:"B09M8F5LM1",f:"Bracelet"},
+ clearquartz:{n:"Clear Quartz",c:["#9fb0bf","#ffffff"],m:"The \u201cmaster healer\u201d that brings clarity and amplifies every intention.",q:"natural clear quartz crystal",a:"B07TTC4W4W",f:"Tower"},
+ aventurine:{n:"Green Aventurine",c:["#22804f","#8fd3a8"],m:"Known as the \u201cstone of opportunity\u201d for luck, growth and fresh chances.",q:"natural green aventurine bracelet",a:"B08TLRVYT3",f:"Bracelet"},
+ moonstone:{n:"Moonstone",c:["#9aa6c2","#f6f3ff"],m:"Emotional balance, intuition and new beginnings.",q:"natural rainbow moonstone bracelet",a:"B0D49DLR9F",f:"Bracelet"},
+ carnelian:{n:"Carnelian",c:["#b23d14","#f39a5b"],m:"Courage, motivation and creative fire.",q:"natural carnelian crystal bracelet",a:"B0CVTRR9NQ",f:"Bracelet"},
+ peridot:{n:"Peridot",c:["#6f961a","#d6ee72"],m:"Positivity, letting go of the past and opening to abundance.",q:"natural peridot crystal bracelet",a:"B0CT2MRHWW",f:"Bracelet"},
+ lapis:{n:"Lapis Lazuli",c:["#183383","#5577dd"],m:"Wisdom, truth and confident self-expression.",q:"natural lapis lazuli bracelet",a:"B0CW17K3H9",f:"Bracelet"},
+ tourmaline:{n:"Tourmaline",c:["#b8467b","#6fb07c"],m:"Creativity, compassion and gentle protection.",q:"natural multi tourmaline bracelet",a:"B08TX14432",f:"Bracelet"},
+ citrine:{n:"Citrine",c:["#cf7f08","#f9d76f"],m:"The \u201cmerchant\u2019s stone\u201d of joy, success and abundance.",q:"natural citrine crystal",a:"B0DH2S4RB6",f:"Raw Crystal"},
+ turquoise:{n:"Turquoise",c:["#16918f","#7fdccf"],m:"Protection, healing and good fortune on your journey.",q:"natural turquoise bracelet",a:"B0BS3GK3G5",f:"Bracelet"},
+ sunstone:{n:"Sunstone",c:["#c4541f","#f7b46b"],m:"Confidence, leadership and the warmth of the Sun.",q:"natural sunstone crystal bracelet",a:"B08TM2L4WX",f:"Bracelet"},
+ blacktourmaline:{n:"Black Tourmaline",c:["#141418","#5d5d68"],m:"Strong protection and grounding against negative energy.",q:"natural black tourmaline crystal",a:"B01M0Y73UO",f:"Raw Crystal"},
+ rosequartz:{n:"Rose Quartz",c:["#dc7a9a","#fcd6e2"],m:"Unconditional love, self-love and gentle heart healing.",q:"natural rose quartz crystal",a:"B07KKD9ZLS",f:"Tumbled Stones"},
+ tigereye:{n:"Tiger\u2019s Eye",c:["#7a4810","#d9a640"],m:"Focus, willpower and confident decisions.",q:"natural tiger eye bracelet",a:"B07TBSK79Z",f:"Bracelet"},
+ pyrite:{n:"Pyrite",c:["#7c6a38","#eedb92"],m:"\u201cFool\u2019s gold\u201d, kept to attract wealth and prosperity.",q:"natural pyrite crystal",a:"B07KM6GRSX",f:"Cluster"},
+ hematite:{n:"Hematite",c:["#2f3237","#a3a9b1"],m:"Grounding, stability and steady focus.",q:"natural hematite bracelet",a:"B0DCVQ3ZNT",f:"Bracelet"},
+ labradorite:{n:"Labradorite",c:["#24455f","#86c0d0"],m:"Intuition, inner magic and transformation.",q:"natural labradorite crystal",a:"B0BXXP1YPS",f:"Tumbled Stones"},
+ selenite:{n:"Selenite",c:["#c9c9c0","#ffffff"],m:"Pure, high-vibration light that cleanses your energy.",q:"natural selenite crystal",a:"B07ZCQ54T1",f:"Wand"},
+ jade:{n:"Green Jade",c:["#24704a","#82caa0"],m:"An ancient symbol of prosperity, harmony and long life.",q:"natural green jade bracelet",a:"B08TMH1PTP",f:"Bracelet"},
+ smoky:{n:"Smoky Quartz",c:["#4f3d2f","#ae977f"],m:"Releases stress and grounds a busy mind.",q:"natural smoky quartz crystal",a:"B083KGJ6HX",f:"Bracelet"},
+ fluorite:{n:"Fluorite",c:["#54489f","#86d4bb"],m:"Focus, order and mental clarity.",q:"natural fluorite crystal",a:"B08597DG1W",f:"Crystal"},
+ mossagate:{n:"Moss Agate",c:["#38623a","#b0cd9f"],m:"Gentle renewal, patience and a connection to nature.",q:"natural moss agate crystal",a:"B00O72JB66",f:"Tumbled Stones"},
+ rhodonite:{n:"Rhodonite",c:["#a73a57","#ec9eac"],m:"Forgiveness, emotional healing and kind love.",q:"natural rhodonite bracelet",a:"B07MQ4P4FZ",f:"Bracelet"}
 };
 const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const BIRTH=[
@@ -905,43 +933,112 @@ function reading(r){
 }
 const ord=n=>n+((n%10===1&&n!==11)?"st":(n%10===2&&n!==12)?"nd":(n%10===3&&n!==13)?"rd":"th");
 const orb=(k,cls="")=>{const s=STONES[k];return `<span class="orb ${cls}" style="--c1:${s.c[0]};--c2:${s.c[1]}" aria-hidden="true"></span>`};
-const stoneUrl=k=>amazonUrl({cat:"crystals",query:STONES[k].q});
+const stoneUrl=k=>amazonUrl({cat:"crystals",query:STONES[k].q,asin:STONES[k].a});
 const buyBtn=k=>`<a class="buy" href="${stoneUrl(k)}" target="_blank" rel="sponsored noopener noreferrer" data-stone="${k}">Buy ${esc(STONES[k].n)} on Amazon \u2197</a>`;
 function fmtDate(R){return R.d+" "+MONTHS[R.m-1]+" "+R.y}
 
+/* ---- fuller reading: one clear stone to buy, then the detail ---- */
+const BEN={
+ garnet:["Grounds restless energy","Builds commitment and passion","Protects you during big changes"],
+ amethyst:["Calms an overthinking mind","Supports deep, peaceful sleep","Opens your intuition"],
+ aquamarine:["Soothes fear and stress","Helps you speak your truth","Brings calm, flowing energy"],
+ clearquartz:["Amplifies your intentions","Brings mental clarity","Boosts every other crystal you own"],
+ aventurine:["Attracts luck and new opportunities","Opens the heart to growth","Eases worry about money"],
+ moonstone:["Balances your emotions","Supports new beginnings","Strengthens intuition and feminine energy"],
+ carnelian:["Boosts courage and motivation","Sparks creativity","Restores vitality and drive"],
+ peridot:["Releases old hurt and jealousy","Invites abundance","Lifts your mood"],
+ lapis:["Deepens wisdom and inner truth","Supports clear communication","Strengthens self-expression"],
+ tourmaline:["Balances all your energies","Encourages joy and compassion","Shields you from negativity"],
+ citrine:["Attracts wealth and success","Brings warmth and optimism","Boosts confidence"],
+ turquoise:["Protects you, especially while travelling","Brings calm communication","Supports healing"],
+ sunstone:["Lights up your confidence","Brings joy and leadership","Helps you shine and be seen"],
+ blacktourmaline:["Strong protection from negativity","Grounds anxious energy","Clears the energy of your space"],
+ rosequartz:["Opens your heart to love","Heals emotional wounds","Builds self-love and kindness"],
+ tigereye:["Builds courage and focus","Supports wise decisions","Protects your energy"],
+ pyrite:["Attracts money and abundance","Builds willpower and drive","Shields you from negative energy"],
+ hematite:["Grounds and steadies you","Builds focus and discipline","Absorbs stress"],
+ labradorite:["Awakens your intuition","Protects your aura","Supports transformation"],
+ selenite:["Cleanses your space and your other crystals","Brings peace and light","Clears mental clutter"],
+ jade:["Invites prosperity and good fortune","Brings harmony at home","Supports health and long life"],
+ smoky:["Releases stress and negativity","Grounds big emotions","Helps you let go of the past"],
+ fluorite:["Improves focus and learning","Organises scattered thoughts","Clears confusion"],
+ mossagate:["Supports new growth","Connects you with nature","Brings steady wellbeing"],
+ rhodonite:["Heals relationships","Supports forgiveness","Builds emotional balance"]
+};
+const NOWATER=new Set(["selenite","pyrite","hematite","turquoise","labradorite"]);
+const PLANET={1:"confidence, leadership and vitality",2:"emotions, intuition and nurturing",3:"wisdom, growth and good fortune",4:"originality, sudden change and fresh thinking",5:"intelligence, communication and business sense",6:"love, beauty, comfort and harmony",7:"spirituality, intuition and inner knowing",8:"discipline, patience and long-term success",9:"energy, courage and action"};
+const NUMD={
+ 1:"You are independent and driven, born to start new things. Your lesson is to lead with your heart, not pressure.",
+ 2:"You are sensitive and caring, gifted at bringing people together. Your lesson is to honour your own needs too.",
+ 3:"You are expressive, joyful and creative. Your lesson is to focus your many ideas into one clear direction.",
+ 4:"You are practical, loyal and hardworking. Your lesson is to allow yourself rest and flexibility.",
+ 5:"You are curious, adventurous and adaptable. Your lesson is to build steady roots that support your freedom.",
+ 6:"You are loving, responsible and family-centred. Your lesson is to care for yourself as you care for others.",
+ 7:"You are thoughtful, spiritual and wise. Your lesson is to trust life and let people in.",
+ 8:"You are ambitious, strong and success-minded. Your lesson is to balance material goals with inner peace.",
+ 9:"You are compassionate and generous, here to serve. Your lesson is to let go of the past with love.",
+ 11:"You carry a master number of intuition and inspiration. Your lesson is to trust your inner voice and stay grounded.",
+ 22:"You carry a master number of big visions made real. Your lesson is to build step by step without self-doubt.",
+ 33:"You carry a master number of healing and teaching. Your lesson is to nurture others without losing yourself."
+};
+const AFF={luck:"I am open to blessings, and good fortune flows to me easily.",abundance:"I am grateful for all I have, and abundance keeps flowing into my life.",money:"Money comes to me easily and often, and I use it wisely.",mindset:"My mind is calm, clear and focused on what I truly want.",health:"My body is healing, strong and full of energy.",career:"I am confident, capable and ready for my next big opportunity.",relationship:"I give and receive love freely, and my relationships are healthy and kind."};
+const WHY={abundance:"you want more abundance",money:"you want more money",mindset:"you want a calmer, stronger mindset",health:"you want better health and wellbeing",career:"you want to grow in your career",relationship:"you want more love and better relationships"};
+const formOf=k=>STONES[k].f||(/bracelet/i.test(STONES[k].q)?"Bracelet":"Crystal");
+const productOf=k=>STONES[k].n+" "+formOf(k);
+const searchUrl=k=>amazonUrl({cat:"crystals",query:STONES[k].q});
+const moreLink=(k,label)=>`<a class="seemore" href="${searchUrl(k)}" target="_blank" rel="sponsored noopener noreferrer" data-stone="${k}">${label||"See more "+esc(STONES[k].n)+" options"} \u2192</a>`;
+
 function renderReading(r){
  const R=reading(r), first=esc(r.name.trim().split(/\s+/)[0]||r.name), mk=R.mk, lucky=mk.s, focus=r.focus||"";
- const mini=(lab,k,line)=>`<article class="mini">${orb(k)}<div><span class="lab">${lab}</span><h3>${esc(STONES[k].n)}</h3><p>${line}</p>${buyBtn(k)}</div></article>`;
- const minis=[
-  mini("Birthstone \u00b7 "+MONTHS[R.m-1],R.birth.s,esc(STONES[R.birth.s].m)+(R.birth.note?" "+esc(R.birth.note):" ")+` <em>Traditional stone: ${esc(R.birth.t)}.</em>`),
-  mini("Life Path "+R.lp+" \u00b7 "+NUM[R.lp].t,NUM[R.lp].s,esc(STONES[NUM[R.lp].s].m)+" Your Life Path comes from adding every digit of your birth date."),
-  R.nn?mini("Name Number "+R.nn+" \u00b7 "+NUM[R.nn].t,NUM[R.nn].s,esc(STONES[NUM[R.nn].s].m)+" Your Name Number comes from the letters of your name."):"",
-  mini("Zodiac \u00b7 "+R.z.name+" ("+ELEM[R.z.el]+")",R.z.s,esc(STONES[R.z.s].m)+` As a ${ELEM[R.z.el]} sign, your energy is ${ELTXT[R.z.el]}.`)
+ const fa=AREAS.find(a=>a.k===focus&&a.el);
+ const pick=fa?fa.el[R.z.el]:lucky, P=STONES[pick], wrist=formOf(pick)==="Bracelet";
+ const aff=AFF[focus]||AFF.luck;
+ const why=fa
+  ?`Because ${WHY[focus]}, your stone is <b>${esc(P.n)}</b>. It is the ${esc(fa.t.toLowerCase())} crystal for your <b>${ELEM[R.z.el]}</b> energy as a ${R.z.name}, whose nature is ${ELTXT[R.z.el]}.`
+  :`You were born on the ${ord(R.d)}, so your Vedic birth number (Mulank) is <b>${R.mul}</b>, ruled by <b>${mk.p}</b>, the planet of ${PLANET[R.mul]}. Its traditional navaratna gem is <b>${esc(mk.g)}</b>, and <b>${esc(P.n)}</b> is the gentle everyday crystal that carries the same energy.`;
+ const use=fa?fa.use:(wrist?`Wear it on your left wrist every day, starting on a ${mk.day}.`:`Keep it close to you, on your bedside or work desk, starting on a ${mk.day}.`);
+ const cleanse=NOWATER.has(pick)?"Do not wash it: hold it in the smoke of dhoop or sage for a minute, or leave it on a windowsill in moonlight overnight":"Rinse it for a few seconds under running water, or hold it in the smoke of dhoop or sage, then leave it in moonlight overnight";
+ const card=(lab,k,body,extra)=>`<article class="rcard">${orb(k)}<div><span class="lab">${lab}</span><h3>${esc(STONES[k].n)}</h3><p>${body}</p>${extra||""}</div></article>`;
+ const cards=[
+  pick!==lucky?card("Lucky Stone \u00b7 Mulank "+R.mul,lucky,`Ruled by ${mk.p}, the planet of ${PLANET[R.mul]}. Traditional gem: ${esc(mk.g)}. ${esc(STONES[lucky].m)}`+(mk.care?` <em>${esc(mk.g)} itself should be worn only after a personal chart reading.</em>`:"")):"",
+  card("Birthstone \u00b7 "+MONTHS[R.m-1],R.birth.s,esc(STONES[R.birth.s].m)+(R.birth.note?" "+esc(R.birth.note):"")+` <em>Traditional stone: ${esc(R.birth.t)}.</em>`,moreLink(R.birth.s,"See options for your birthstone")),
+  card("Life Path "+R.lp+" \u00b7 "+NUM[R.lp].t,NUM[R.lp].s,esc(NUMD[R.lp])+" Your Life Path comes from adding every digit of your birth date."),
+  R.nn?card("Name Number "+R.nn+" \u00b7 "+NUM[R.nn].t,NUM[R.nn].s,esc(NUMD[R.nn])+" Your Name Number comes from the letters of your name."):"",
+  card("Zodiac \u00b7 "+R.z.name+" ("+ELEM[R.z.el]+")",R.z.s,`As a ${ELEM[R.z.el]} sign, your energy is ${ELTXT[R.z.el]}. ${esc(STONES[R.z.s].m)}`)
  ].join("");
- let areas=AREAS.filter(a=>a.k!=="luck");
- if(focus&&focus!=="luck")areas=[...areas.filter(a=>a.k===focus),...areas.filter(a=>a.k!==focus)];
- const acards=areas.map(a=>{const k=a.el[R.z.el],s=STONES[k];return `<article class="acard${a.k===focus?" focus":""}">${a.k===focus?'<span class="ftag">Your focus</span>':""}
-  <div class="ahd"><span class="aic" aria-hidden="true">${a.ic}</span><span>${a.t}</span></div>${orb(k)}<h3>${esc(s.n)}</h3>
-  <p>${esc(s.m)} Chosen for your ${ELEM[R.z.el]} energy.</p><p class="use"><b>How to use:</b> ${esc(a.use)}</p>${buyBtn(k)}</article>`}).join("");
- const kit=[...new Set([lucky,R.birth.s,NUM[R.lp].s,...areas.map(a=>a.el[R.z.el])])];
- const share=encodeURIComponent(`My lucky stone is ${STONES[lucky].n} \u2728 Find yours free at ${location.href.split("#")[0]}#lucky-stone`);
- return `<div class="crumb"><a href="#welcome">Home</a> \u203a <a href="#lucky-stone">Find My Lucky Stone</a> \u203a Your reading</div>
+ let areas=AREAS.filter(a=>a.el);
+ if(fa)areas=[fa,...areas.filter(a=>a!==fa)];
+ const map=areas.map(a=>{const k=a.el[R.z.el];return `<div class="mrow${a===fa?" on":""}"><span class="mic" aria-hidden="true">${a.ic}</span><div><b>${a.t}</b><small>${esc(STONES[k].n)}</small></div><p>${esc(a.use)}</p></div>`}).join("");
+ const share=encodeURIComponent(`My Soulful crystal is ${P.n} \u2728 Find yours free at ${location.href.split("#")[0]}#lucky-stone`);
+ const buyBig=`<a class="buy big" href="${stoneUrl(pick)}" target="_blank" rel="sponsored noopener noreferrer" data-stone="${pick}">Buy my ${esc(productOf(pick))} on Amazon \u2197</a>`;
+ return `<div class="crumb"><a href="#home">Home</a> \u203a <a href="#lucky-stone">Find My Lucky Stone</a> \u203a Your reading</div>
  <section class="rhead"><p class="eyebrow">Your personal crystal reading</p><h1>Namaste, ${first}</h1>
   <p class="facts"><span>Born ${fmtDate(R)}</span><span>${R.z.name} \u00b7 ${ELEM[R.z.el]}</span><span>Mulank ${R.mul}</span><span>Life Path ${R.lp}</span>${R.nn?`<span>Name Number ${R.nn}</span>`:""}</p></section>
- <section class="lhero${focus==="luck"?" focus":""}">
-  <div class="lvis">${orb(lucky,"xl")}</div>
-  <div><span class="lab">\u2727 Your Lucky Stone</span><h2>${esc(STONES[lucky].n)}</h2>
-   <p>You were born on the ${ord(R.d)}, so your Vedic birth number (Mulank) is <b>${R.mul}</b>, ruled by <b>${mk.p}</b>. Its traditional navaratna gem is <b>${esc(mk.g)}</b>. ${esc(STONES[lucky].n)} is the gentle everyday crystal that carries the same energy.</p>
-   ${mk.care?`<p class="care">Traditional ${esc(mk.g)} is a powerful gem that astrologers advise wearing only after a personal chart reading. ${esc(STONES[lucky].n)} is a safe crystal to start with.</p>`:""}
+ <section class="lhero pickc">
+  <div class="lvis">${orb(pick,"xl")}</div>
+  <div><span class="lab">\u2727 The one stone to buy for you</span><h2>Your ${esc(productOf(pick))}</h2>
+   <p>${why}</p>
+   <ul class="ben">${BEN[pick].map(b=>`<li>${b}</li>`).join("")}</ul>
+   ${!fa&&mk.care?`<p class="care">Traditional ${esc(mk.g)} is a powerful gem that astrologers advise wearing only after a personal chart reading. ${esc(P.n)} is the safe crystal to start with.</p>`:""}
    <div class="lucky3"><span><b>Lucky number</b>${R.mul}</span><span><b>Lucky colour</b>${mk.col}</span><span><b>Lucky day</b>${mk.day}</span></div>
-   <p class="use"><b>How to use:</b> Wear it as a bracelet on your right wrist or as a pendant, starting on a ${mk.day}. Cleanse it under the full moon each month and set your intention while holding it.</p>
-   ${buyBtn(lucky)}</div>
+   ${buyBig}
+   <p class="pnote">One top-rated pick, chosen so you don't have to search. ${moreLink(pick)}</p></div>
  </section>
- <section class="sec2"><div class="st"><h2>Your Personal Stones</h2><div class="star">\u2726</div><p>From your birth month, your numbers and your zodiac sign</p></div><div class="minis">${minis}</div></section>
- <section class="sec2"><div class="st"><h2>Your Crystal for Every Area of Life</h2><div class="star">\u2726</div><p>Chosen for your ${ELEM[R.z.el]} energy as a ${R.z.name}</p></div><div class="areas">${acards}</div></section>
- <section class="kit"><h2>Your Crystal Kit</h2><p>Start with your lucky stone, then add the one for the area you most want to grow.</p>
-  <div class="kitrow">${kit.map(k=>`<a href="${stoneUrl(k)}" target="_blank" rel="sponsored noopener noreferrer" data-stone="${k}">${orb(k,"sm")}<span>${esc(STONES[k].n)}</span></a>`).join("")}</div>
-  <div class="kitbtns"><a class="pill" href="https://wa.me/?text=${share}" target="_blank" rel="noopener">Share my lucky stone on WhatsApp</a><a class="pill gold" href="#home">Explore the full store \u2192</a><a class="again" href="#lucky-stone">Do another reading</a></div></section>
+ <section class="sec2"><div class="st"><h2>How to Activate Your ${esc(P.n)}</h2><div class="star">\u2726</div><p>A simple 7-day ritual to begin</p></div>
+  <ol class="ritual">
+   <li><b>Day 1, on a ${mk.day}: cleanse it.</b> ${cleanse}.</li>
+   <li><b>Set your intention.</b> Hold it in both hands, take 7 slow breaths and say your affirmation three times.</li>
+   <li><b>Days 1 to 7: keep it with you.</b> ${esc(use)}</li>
+   <li><b>Every morning:</b> touch the stone and repeat your affirmation once before you start your day.</li>
+   <li><b>Day 7: notice the shift.</b> Write down one change you feel, however small. Cleanse it again on every full moon.</li>
+  </ol>
+  <blockquote class="aff"><span>Your affirmation</span>\u201c${aff}\u201d</blockquote>
+ </section>
+ <section class="sec2"><div class="st"><h2>Your Full Reading</h2><div class="star">\u2726</div><p>What your birth date and your name say about you</p></div><div class="rcards">${cards}</div></section>
+ <section class="sec2"><div class="st"><h2>Your Crystal Map for Life</h2><div class="star">\u2726</div><p>Chosen for your ${ELEM[R.z.el]} energy as a ${R.z.name}. Start with your one stone above; add these later.</p></div><div class="cmap">${map}</div></section>
+ <section class="kit"><h2>Ready to begin, ${first}?</h2><p>Start with just one stone. Your ${esc(productOf(pick))} is waiting for you.</p>
+  ${buyBig}
+  <div class="kitbtns" style="margin-top:18px"><a class="pill" href="https://wa.me/?text=${share}" target="_blank" rel="noopener">Share my reading on WhatsApp</a><a class="again" href="#home">Explore the full store \u2192</a><a class="again" href="#lucky-stone">Do another reading</a></div></section>
  <p class="rdisc">Crystal and numerology guidance is shared from spiritual tradition to support your intentions and wellbeing. It does not replace medical, financial or professional advice.</p>`;
 }
 
